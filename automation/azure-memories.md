@@ -35,11 +35,10 @@ walkthroughs** and **lessons-learned** pieces — to the site's Azure section.
 
 Pull the **first unshipped** item that is not already in the running log, then move it
 to the log when the PR is open. Alternate `how-to` / `lessons-learned` against the most
-recent shipped post (latest shipped is `how-to`, so the next post is `lessons-learned`).
+recent shipped post (latest shipped is `lessons-learned`, so the next post is `how-to`).
 
 ### Still queued (from the original list)
 
-- lessons-learned: Landing Zone management-group design that survives reorgs
 - how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
 - lessons-learned: Migrating to Azure Container Apps from App Service
 - how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
@@ -93,6 +92,8 @@ recent shipped post (latest shipped is `how-to`, so the next post is `lessons-le
 
 ## Running log (append shipped posts here)
 
+- **2026-12-07** — `lessons-learned`: "Lessons Learned: Landing Zone Management Groups That Survive Reorgs"
+  (`_posts/2026-12-07-landing-zone-management-groups-survive-reorgs.md`).
 - **2026-06-20** — `how-to`: "Azure Landing Zones: A Pragmatic Quickstart"
   (`_posts/2026-06-20-azure-landing-zones-quickstart.md`).
 - **2026-06-13** — `lessons-learned`: "Scaling Bicep Modules Without the Pain"
