@@ -20,7 +20,7 @@ _Last updated: 2026-06-20_
 Each morning, scan reputable medical literature and publish a concise **Daily Health
 Briefing** to the website, with one section per standing topic and real source citations.
 
-- **Live page:** https://learn.apnet-remote.net/apremote.github.io/health/
+- **Live page:** https://blog.apnet-remote.net/health/
 - **How it's published:** write JSON files into the `health/` folder of repo
   `j00x/apremote.github.io` and push to `main` (auto-deploys). Full steps in
   `automation/health-briefing-agent.md`.

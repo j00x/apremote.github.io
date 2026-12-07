@@ -80,7 +80,7 @@ jobs:
             - Category: `${{ steps.gen.outputs.category }}`
 
             Review the post (and tweak as needed), then merge to publish to
-            `https://learn.apnet-remote.net/apremote.github.io/azure/`.
+            `https://blog.apnet-remote.net/azure/`.
 
             > Primary publisher is the Cursor Agent Automation (see `automation/README.md`).
           add-paths: |

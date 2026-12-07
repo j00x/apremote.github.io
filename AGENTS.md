@@ -2,8 +2,8 @@
 
 ## Cursor Cloud specific instructions
 
-This repo is the **`apremote.github.io`** Jekyll site (a GitHub Pages *project* site served at
-`/apremote.github.io/`). It is a personal site for "Adam Pratt" with weekly Azure blog posts
+This repo is the **`apremote.github.io`** Jekyll site, published at
+**`https://blog.apnet-remote.net/`**. It is a personal site for "Adam Pratt" with weekly Azure blog posts
 (`_posts/`), a client-side Health briefing page (`health/`), and content-generation automation
 (`automation/`). Production builds run via GitHub Actions (`.github/workflows/jekyll-gh-pages.yml`);
 local dev uses Jekyll directly.
@@ -11,9 +11,7 @@ local dev uses Jekyll directly.
 ### Services / how to run
 
 - **Jekyll site (local dev):** `bundle exec jekyll serve --host 0.0.0.0 --port 4000 --livereload`
-  - Because `baseurl: "/apremote.github.io"`, the site is served at
-    **`http://localhost:4000/apremote.github.io/`** (not the bare `/`). The bare root returns 404 —
-    this is expected; always include the baseurl path.
+  - `baseurl` is empty, so local dev is **`http://localhost:4000/`**.
   - `--livereload`/`--watch` auto-regenerates on file changes (including new `_posts/*.md`).
 - **Build only:** `bundle exec jekyll build` (output in `_site/`, gitignored).
 - **Azure post generator (`automation/scripts/generate_azure_post.py`):** real runs need
@@ -33,5 +31,6 @@ local dev uses Jekyll directly.
   `health/index.json` (see `health/README.md`). No rebuild logic beyond Jekyll copying the files.
 - There is **no automated test suite or linter**; "verification" = a clean `bundle exec jekyll build`
   plus loading pages from the dev server.
-- The custom domain `learn.apnet-remote.net` belongs to the sibling **`j00x.github.io`** user-site
-  repo. Do **not** add a `CNAME` here.
+- This repo's custom domain is **`blog.apnet-remote.net`** (`CNAME` in the repo root).
+  `learn.apnet-remote.net` still belongs to the sibling **`j00x.github.io`** user site.
+  Do **not** point this repo at `learn.apnet-remote.net`.

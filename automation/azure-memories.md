@@ -20,7 +20,7 @@ _Last updated: 2026-12-07_
 Publish a focused **Azure** article on a **weekly** cadence — alternating **how-to
 walkthroughs** and **lessons-learned** pieces — to the site's Azure section.
 
-- **Live section:** https://learn.apnet-remote.net/apremote.github.io/azure/
+- **Live section:** https://blog.apnet-remote.net/azure/
 - **How it's published:** the weekly Cursor automation opens a **review pull request**
   (the post plus this file). Merging to `main` deploys. Do not push the post straight
   to `main`. Full steps in `automation/azure-blog-agent.md`.
@@ -86,7 +86,7 @@ recent shipped post (latest shipped is `lessons-learned`, so the next post is `h
 - Repo `j00x/apremote.github.io` (a **project site** under the `j00x.github.io` user site).
 - File to write each run: `_posts/YYYY-MM-DD-<slug>.md` (front matter + Markdown). No manifest.
 - Required front matter: `title`, `category` (`how-to`|`lessons-learned`), `tags`, `summary`.
-- Post URL: `/apremote.github.io/azure/YYYY/MM/DD/<slug>/`.
+- Post URL: `/azure/YYYY/MM/DD/<slug>/`.
 - Full schema + publishing steps (incl. running from Azure via the GitHub Contents API):
   `automation/azure-blog-agent.md`.
 

@@ -5,13 +5,11 @@ description: >-
   Weekly Azure how-tos and lessons learned, plus a daily health research briefing.
 author: Adam Pratt
 
-# This is a PROJECT site under the j00x user site (which owns the custom
-# domain learn.apnet-remote.net). It is served at the /apremote.github.io/
-# subpath, so baseurl is the repo name. Do NOT add a CNAME here — the domain
-# belongs to the j00x.github.io user-site repo.
-# Live at: https://learn.apnet-remote.net/apremote.github.io/
-url: "https://learn.apnet-remote.net"
-baseurl: "/apremote.github.io"
+# Custom domain for this project site. learn.apnet-remote.net stays on the
+# j00x.github.io user site. This repo is served at the root of its own hostname.
+# Live at: https://blog.apnet-remote.net/
+url: "https://blog.apnet-remote.net"
+baseurl: ""
 
 # Social / contact (edit handles as needed)
 social:

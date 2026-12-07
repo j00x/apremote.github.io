@@ -132,7 +132,7 @@ The site is a static GitHub Pages project; publishing = committing files to the 
 to `main` auto-deploys (no extra build step on your side).
 
 - **Repo:** `j00x/apremote.github.io`  •  **Branch:** `main`  •  **Path:** `health/`
-- **Live page:** `https://learn.apnet-remote.net/apremote.github.io/health/`
+- **Live page:** `https://blog.apnet-remote.net/health/`
 
 Steps each run:
 
@@ -151,7 +151,7 @@ Steps each run:
    git push origin main
    ```
 6. (Optional) After ~1–10 min, confirm it's live:
-   `https://learn.apnet-remote.net/apremote.github.io/health/briefings/<DATE>.json`
+   `https://blog.apnet-remote.net/health/briefings/<DATE>.json`
 
 **Primary path (Cursor Agent Automation):** commit and push to `main` every run — do **not**
 open a review PR. Daily briefings must publish without waiting for a human merge.

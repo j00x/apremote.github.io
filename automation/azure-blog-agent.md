@@ -104,8 +104,8 @@ The site is a static GitHub Pages project; publishing = committing the post to t
 push to `main` auto-deploys.
 
 - **Repo:** `j00x/apremote.github.io`  •  **Branch:** `main`  •  **Path:** `_posts/`
-- **Live section:** `https://learn.apnet-remote.net/apremote.github.io/azure/`
-- **Post URL pattern:** `/apremote.github.io/azure/YYYY/MM/DD/<slug>/`
+- **Live section:** `https://blog.apnet-remote.net/azure/`
+- **Post URL pattern:** `/azure/YYYY/MM/DD/<slug>/`
 
 Steps each run:
 

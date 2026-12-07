@@ -79,7 +79,7 @@ jobs:
             - Sections: `${{ steps.gen.outputs.sections }}`
 
             Review the briefing (verify every source resolves), then merge to publish to
-            `https://learn.apnet-remote.net/apremote.github.io/health/`.
+            `https://blog.apnet-remote.net/health/`.
 
             > Primary publisher is the Cursor Agent Automation, which commits to `main`
             > directly (see `automation/README.md`).
