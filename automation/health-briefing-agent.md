@@ -153,9 +153,12 @@ Steps each run:
 6. (Optional) After ~1–10 min, confirm it's live:
    `https://learn.apnet-remote.net/apremote.github.io/health/briefings/<DATE>.json`
 
-If the automation lacks direct git access, the same two files can be written via the GitHub
-Contents API (one PUT per file) or via a pull request — the file contents and paths are
-identical either way.
+**Primary path (Cursor Agent Automation):** commit and push to `main` every run — do **not**
+open a review PR. Daily briefings must publish without waiting for a human merge.
+
+If the automation lacks direct git push access, the same two files can be written via the
+GitHub Contents API (one PUT per file). Prefer that over a pull request so the live page
+updates the same day.
 
 ## 8. Definition of done
 

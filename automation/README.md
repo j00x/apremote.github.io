@@ -16,14 +16,14 @@ Version-controlled "brains" and runners for the site's content automations. This
 | `scripts/requirements.txt` | Python deps for both generators. |
 | `runbooks/Publish-AzureBlogPost.ps1` | Azure Automation runbook: generate the Azure post + open a PR via the GitHub API. |
 | `runbooks/Publish-HealthBriefing.ps1` | Azure Automation runbook: generate the Health briefing + open a PR via the GitHub API. |
-| `../.github/workflows/publish-azure-post.yml` | GitHub Actions workflow: weekly Azure post -> review PR. |
-| `../.github/workflows/publish-health-briefing.yml` | GitHub Actions workflow: daily Health briefing -> review PR. |
+| `../.github/workflows/publish-azure-post.yml` | GitHub Actions **manual fallback**: Azure post -> review PR. |
+| `../.github/workflows/publish-health-briefing.yml` | GitHub Actions **manual fallback**: Health briefing -> review PR. |
 | `cursor-agent-prompts.md` | Paste-ready prompts to run both as **Cursor Agent Automations** (Option C). |
+| `cursor-automation-prefills/` | JSON payloads for the Cursor Automations editor. |
 
-Both content streams have the **same shape**: an agent instruction file + a memories file +
-a Python generator + a GitHub Actions workflow + an Azure runbook. They **open a pull request
-for review** rather than publishing straight to `main`, so you can tweak before it goes live.
-Switch to direct-publish only if you want fully hands-off posting (see below).
+**Primary publisher is Option C (Cursor Agent Automations).** Health commits straight to
+`main` daily; Azure opens a weekly review PR. Options A/B are manual fallbacks (no schedule)
+that still need Azure OpenAI secrets.
 
 ---
 
@@ -50,49 +50,37 @@ Actions**:
 Also enable PR creation once: **Settings -> Actions -> General -> Workflow permissions ->**
 "Read and write permissions" + "Allow GitHub Actions to create and approve pull requests".
 
-> **Until these secrets exist, the scheduled runs are safe no-ops.** Each workflow's first
-> step (`Preflight`) checks for `AZURE_OPENAI_API_KEY`; if it's missing it logs a warning and
-> skips the rest, so the cron schedule never produces red/failing runs.
+> **Manual runs fail if secrets are missing.** There is no cron schedule on these workflows —
+> Cursor (Option C) is the scheduled publisher. Preflight exits with an error when
+> `AZURE_OPENAI_API_KEY` is unset so a manual run never looks like a green no-op.
 
 For the **Azure Automation runbooks**, the same values live in **Key Vault** instead
 (`aoai-api-key`, plus the `gh-pat-blog` GitHub PAT) with endpoint/deployment as Automation
 variables — see Option B.
 
-### Switching a stream to direct-publish (no review PR)
+### Health direct-publish (Cursor primary)
 
-The daily Health briefing is the most likely candidate for hands-off posting. To publish
-straight to `main` instead of opening a PR, replace the "Open pull request" step in
-`publish-health-briefing.yml` with a commit/push of the generated files, e.g.:
-
-```yaml
-      - name: Commit and push
-        if: steps.preflight.outputs.skip != 'true'
-        run: |
-          git config user.name  "health-briefing-bot"
-          git config user.email "actions@github.com"
-          git add health/briefings/ health/index.json
-          git commit -m "health: add briefing for ${{ steps.gen.outputs.date }}"
-          git push
-```
-
-(The default `GITHUB_TOKEN` with `contents: write` — already granted — can push to `main`.)
+The Cursor Health automation **commits the briefing + `health/index.json` straight to
+`main`** every morning. That avoids a merge backlog. Azure stays on a review PR. The
+Actions Health workflow still opens a draft PR when used as a manual fallback (so you can
+review before merging if you ran it by hand).
 
 ---
 
-## Option A — GitHub Actions (simplest; repo already on GitHub)
+## Option A — GitHub Actions (manual fallback)
 
-Two workflows, same shape — each runs its generator, then opens a **draft PR** with the
-result. Add the [secrets & variables](#secrets--variables-one-set-powers-everything) once and
-both work.
+Two workflows, same shape — each runs its generator, then opens a **draft PR**. They are
+**`workflow_dispatch` only** (no cron) so they do not compete with Cursor. Add the
+[secrets & variables](#secrets--variables-one-set-powers-everything) once if you want this
+fallback.
 
 | Workflow | Generator | Cadence | Output |
 |----------|-----------|---------|--------|
-| **Publish Azure Blog Post** (`publish-azure-post.yml`) | `generate_azure_post.py` | weekly (`0 13 * * 1`) + manual | `_posts/YYYY-MM-DD-<slug>.md` |
-| **Publish Health Briefing** (`publish-health-briefing.yml`) | `generate_health_briefing.py` | daily (`0 10 * * *`) + manual | `health/briefings/YYYY-MM-DD.json` + `health/index.json` |
+| **Publish Azure Blog Post** (`publish-azure-post.yml`) | `generate_azure_post.py` | manual | `_posts/YYYY-MM-DD-<slug>.md` |
+| **Publish Health Briefing** (`publish-health-briefing.yml`) | `generate_health_briefing.py` | manual | `health/briefings/YYYY-MM-DD.json` + `health/index.json` |
 
 **Run manually:** Actions tab → pick the workflow → **Run workflow**. The Azure one takes an
-optional category/topic; the Health one takes an optional date (blank = today, UTC). Adjust a
-`cron` line in the workflow to change the schedule.
+optional category/topic; the Health one takes an optional date (blank = today, UTC).
 
 **Local test (no model / no secrets):**
 
@@ -136,35 +124,32 @@ content and open a PR via the GitHub API. Both share the same Automation setup.
 
 ## Option C — Cursor Agent Automation (recommended for the research)
 
-Run each automation as a **Cursor Agent Automation** (a scheduled cloud agent) instead of — or
-alongside — the Azure OpenAI generators above. **Why this is the better primary path here:** both
-agents' #1 rule is *"only cite real sources you actually found; verify URLs resolve; never
-fabricate."* A bare Azure OpenAI chat-completion (Options A/B) has **no web access**, so it can
-only produce citations from training data — i.e. it structurally cannot satisfy that rule and
-risks stale or hallucinated sources. A Cursor cloud agent has **internet + browser access by
-default** and **built-in git/PR creation**, so it can actually research, verify links, write the
-files, and open a review PR — which is almost certainly how the seed content was produced.
+Run each automation as a **Cursor Agent Automation** (a scheduled cloud agent). **Why this is
+the primary path:** both agents' #1 rule is *"only cite real sources you actually found; verify
+URLs resolve; never fabricate."* A bare Azure OpenAI chat-completion (Options A/B) has **no web
+access**, so it can only produce citations from training data. A Cursor cloud agent has
+**internet + browser access** and **built-in git**, so it can research, verify links, write the
+files, and publish.
 
 **Setup (in Cursor, not in this repo):**
 
 1. Create an automation via the **Agents window**, **`cursor.com/automations`**, or the
-   **`/automate`** skill.
-2. **Trigger:** Scheduled — daily for the Health briefing, weekly for the Azure post (preset or a
-   cron expression).
+   **`/automate`** skill (prefills in `cursor-automation-prefills/`).
+2. **Trigger:** Scheduled — daily for Health (`0 10 * * *`), weekly for Azure (`0 13 * * 1`).
 3. **Repository:** scope it to **`j00x/apremote.github.io`**, base branch **`main`**. (Scheduled
-   automations default to *no repository* — you must attach one so it can open a PR.)
-4. **Prompt:** paste the matching block from `automation/cursor-agent-prompts.md`. The prompt just
-   points the agent at the existing `*-agent.md` + memory files, requires web-verified sources,
-   and asks for a **review PR** (merge → Pages auto-deploys).
+   automations default to *no repository* — you must attach one.)
+4. **Prompt:** paste the matching block from `automation/cursor-agent-prompts.md`.
+   - **Health:** commit briefing + index straight to `main` (no review PR).
+   - **Azure:** open a review PR; merge when ready → Pages auto-deploys.
 
 **Trade-offs vs. Options A/B**
 
 | | Option A/B (Actions / runbook + Azure OpenAI) | Option C (Cursor Agent Automation) |
 |---|---|---|
-| Source research | ❌ no web access — fabrication risk | ✅ live web + browser, verifies URLs |
-| Config lives in repo | ✅ workflow YAML / `.ps1` committed | ❌ defined in the Cursor UI only |
+| Source research | no web access — fabrication risk | live web + browser, verifies URLs |
+| Config lives in repo | workflow YAML / `.ps1` committed | defined in the Cursor UI only |
 | Secrets to manage | Azure OpenAI (+ PAT for runbook) | none (uses your Cursor account) |
-| PR creation | GitHub Actions / GitHub API | built-in, signed/Verified commits |
+| Publish path | draft PR (manual merge) | Health → `main`; Azure → review PR |
 | Cost | Azure OpenAI tokens / Actions minutes | Cursor cloud-agent usage (Max Mode) |
 
 **Gotchas:** scheduled runs are best-effort (never early, may be slightly late) and run in Max
@@ -172,4 +157,5 @@ Mode (per-run billing). If your team enforces a network allowlist, allowlist the
 domains. These agents ingest untrusted web content and auto-run commands — the repo holds no
 secrets (good), and you may want to keep automation "Memories" off/curated to avoid poisoning.
 
-> You can keep Options A/B as a no-Cursor fallback, or retire them once Option C is running.
+> Keep Options A/B as a no-Cursor manual fallback (workflow_dispatch / runbook). Do not re-enable
+> their cron schedules while Option C is the primary publisher.
