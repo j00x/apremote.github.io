@@ -27,39 +27,41 @@ walkthroughs** and **lessons-learned** pieces — to the site's Azure section.
 
 ## Cadence & rotation
 
-- Target **one post per week**.
-- **Alternate** post types: `how-to` one week, `lessons-learned` the next (adjust if a topic
-  clearly fits one type). Keep it varied.
+- Target **one post per week**, on Monday.
+- The dated backlog below is the schedule. Alternate `how-to` and `lessons-learned`.
 
-## Topic backlog (edit freely)
+## Topic backlog (one post per week)
 
-Pull the **first unshipped** item that is not already in the running log, then move it
-to the log when the PR is open. Alternate `how-to` / `lessons-learned` against the most
-recent shipped post (latest shipped is `lessons-learned`, so the next post is `how-to`).
+Each line is the post for that **Monday**. Take the dated item for the current week
+(UTC). If that week already shipped, take the next unshipped Monday. Do not skip ahead,
+and do not write a second post in the same week. Move the line to the running log when
+the review PR is open.
 
-### Still queued (from the original list)
+The latest shipped post is `lessons-learned` (2026-12-07), so the queue starts with
+`how-to` and then alternates.
 
-- how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
-- lessons-learned: Migrating to Azure Container Apps from App Service
-- how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
-- lessons-learned: What changed moving to Azure Distributed SQL (DSQL)
-- how-to: Workload identity federation for GitHub Actions → Azure (no stored secrets)
-- lessons-learned: Private endpoint DNS that still resolved to the public IP
-- how-to: Private endpoints + Private DNS for PaaS (Storage / Key Vault)
-- how-to: Cost guardrails — budgets, anomaly alerts, and tag policies
-
-### Added 2026-12-07 (after the original backlog was committed)
-
-- how-to: Network Security Perimeter — Storage and Key Vault, Transition mode then Enforced
-- lessons-learned: Key Vault access policies to RBAC — what broke for existing apps
-- how-to: Deployment stacks so a platform team can update and delete what Bicep created
-- lessons-learned: Policy exemptions that outlived the incident they were for
-- how-to: AKS workload identity so a pod reads Key Vault with no secret
-- lessons-learned: Forcing private-endpoint traffic through Azure Firewall (UDR + app rules)
-- how-to: Azure DNS Private Resolver in the hub for private-endpoint names
-- lessons-learned: Cutting a workload over from service endpoints to private endpoints
-- how-to: Pin an Azure Verified Module instead of copying another hand-rolled Bicep file
-- lessons-learned: Subscription vending — what was safe to automate and what stayed manual
+- **2026-12-14** — how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
+- **2026-12-21** — lessons-learned: Migrating to Azure Container Apps from App Service
+- **2026-12-28** — how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
+- **2027-01-04** — lessons-learned: What changed moving to Azure Distributed SQL (DSQL)
+- **2027-01-11** — how-to: Workload identity federation for GitHub Actions → Azure (no stored secrets)
+- **2027-01-18** — lessons-learned: Private endpoint DNS that still resolved to the public IP
+- **2027-01-25** — how-to: Private endpoints + Private DNS for PaaS (Storage / Key Vault)
+- **2027-02-01** — lessons-learned: Key Vault access policies to RBAC — what broke for existing apps
+- **2027-02-08** — how-to: Cost guardrails — budgets, anomaly alerts, and tag policies
+- **2027-02-15** — lessons-learned: Policy exemptions that outlived the incident they were for
+- **2027-02-22** — how-to: Network Security Perimeter — Storage and Key Vault, Transition mode then Enforced
+- **2027-03-01** — lessons-learned: Forcing private-endpoint traffic through Azure Firewall (UDR + app rules)
+- **2027-03-08** — how-to: Deployment stacks so a platform team can update and delete what Bicep created
+- **2027-03-15** — lessons-learned: Cutting a workload over from service endpoints to private endpoints
+- **2027-03-22** — how-to: AKS workload identity so a pod reads Key Vault with no secret
+- **2027-03-29** — lessons-learned: Subscription vending — what was safe to automate and what stayed manual
+- **2027-04-05** — how-to: Azure DNS Private Resolver in the hub for private-endpoint names
+- **2027-04-12** — lessons-learned: Diagnostic settings that kept billing a deleted Log Analytics workspace
+- **2027-04-19** — how-to: Pin an Azure Verified Module instead of copying another hand-rolled Bicep file
+- **2027-04-26** — lessons-learned: User-assigned vs system-assigned managed identity on a shared platform
+- **2027-05-03** — how-to: NAT Gateway for spoke egress when the hub firewall is the wrong path
+- **2027-05-10** — lessons-learned: A management-group policy that denied the platform subscription itself
 
 ## Voice & style (learned preferences)
 
