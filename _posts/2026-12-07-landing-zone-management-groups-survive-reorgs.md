@@ -109,21 +109,41 @@ holding group) so nothing lands unmanaged under Tenant Root.
 When a workload changes archetype — Online to Corp, or into a PCI MG — the
 subscription **inherits the destination's policies and RBAC**. Existing resources
 are audited against new policies; they are not magically remediated. Before you
-move, inventory what will break:
+move, compare what the subscription inherits **today** with what the destination
+assigns — `az policy state summarize` at the target MG only reports resources
+already under that MG, so it is not a pre-move preview for the incoming
+subscription ([CAF transition guidance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/enterprise-scale/transition)):
 
 ```bash
-# See where the subscription sits today
-az account management-group entity list \
-  --query "[?name=='aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee']"
+SUB=aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
+DEST_MG=corp
 
-# Preview policy compliance at the destination archetype (example: Corp)
-az policy state summarize \
-  --management-group corp
+# Where the subscription sits today
+az account management-group entity list \
+  --query "[?name=='${SUB}']"
+
+# Policies the subscription inherits now (direct + parent MGs)
+az policy assignment list \
+  --scope "/subscriptions/${SUB}" \
+  --disable-scope-strict-match true \
+  --query "[].{name:displayName, scope:scope, mode:enforcementMode}" \
+  -o table
+
+# Policies waiting at the destination archetype (and its parents)
+az policy assignment list \
+  --scope "/providers/Microsoft.Management/managementGroups/${DEST_MG}" \
+  --disable-scope-strict-match true \
+  --query "[].{name:displayName, scope:scope, mode:enforcementMode}" \
+  -o table
+
+# Diff those lists (and an ARG inventory of locations/SKUs) before you move.
+# True compliance against destination policies appears only after the move —
+# then run: az policy state trigger-scan --subscription "$SUB"
 
 # Move only after Owner/write rights exist on child + current + target parents
 az account management-group subscription add \
-  --name corp \
-  --subscription aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
+  --name "$DEST_MG" \
+  --subscription "$SUB"
 ```
 
 Watch custom role definitions: if a role's `AssignableScopes` lives on the old
