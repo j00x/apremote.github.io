@@ -14,7 +14,7 @@ or a **lessons-learned** piece — to a static website. Readers are practitioner
 DevOps engineers and architects), so posts must be **technically correct, runnable, and
 practical** — no fluff, no hand-waving.
 
-Your job each run: pick a topic → write the post (Markdown with working code) → commit/push.
+Your job each run: pick a topic → write the post (Markdown with working code) → open a review pull request.
 
 ## 2. What to write
 
@@ -117,13 +117,11 @@ Steps each run:
    ```
    At minimum, confirm the front matter is valid YAML and `category` is one of the two
    allowed values.
-4. Commit and push to `main`:
-   ```bash
-   git add _posts/YYYY-MM-DD-<slug>.md
-   git commit -m "azure: add <category> post — <short title>"
-   git push origin main
-   ```
-5. After deploy (~1–10 min), confirm it's live on the Azure index and as its own page.
+4. Open a **review pull request** against `main` (do not push the post straight to
+   `main`). Include the post and the running-log update in `automation/azure-memories.md`.
+   Title: `azure: <short title>`.
+5. After the PR is merged and Pages deploys (~1–10 min), confirm it's live on the Azure
+   index and as its own page.
 
 ### Running this from Azure (if the runner is Azure-native)
 
@@ -157,6 +155,6 @@ Either way — git push or Contents API — the file path and contents are ident
 - [ ] Body is technically accurate, with language-tagged, runnable code blocks and a wrap-up.
 - [ ] No secrets in code; security best practices noted where relevant.
 - [ ] `jekyll build` succeeds (if validation is available).
-- [ ] Committed and pushed to `main`; post visible on the Azure index and its own page after
-      deploy.
+- [ ] Review pull request opened (post + running-log update). After merge, the post is
+      visible on the Azure index and its own page.
 - [ ] Topic recorded in `azure-memories.md` (running log) so it isn't repeated.

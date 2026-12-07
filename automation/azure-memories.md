@@ -5,7 +5,7 @@
 > learned over time. When something durable changes (a new preference, a published topic, a
 > correction), update the relevant section here so future runs stay consistent.
 
-_Last updated: 2026-06-21_
+_Last updated: 2026-12-07_
 
 ## Who this is for
 
@@ -21,9 +21,9 @@ Publish a focused **Azure** article on a **weekly** cadence — alternating **ho
 walkthroughs** and **lessons-learned** pieces — to the site's Azure section.
 
 - **Live section:** https://learn.apnet-remote.net/apremote.github.io/azure/
-- **How it's published:** write a Markdown post into `_posts/` of repo
-  `j00x/apremote.github.io` and push to `main` (auto-deploys). Full steps in
-  `automation/azure-blog-agent.md`.
+- **How it's published:** the weekly Cursor automation opens a **review pull request**
+  (the post plus this file). Merging to `main` deploys. Do not push the post straight
+  to `main`. Full steps in `automation/azure-blog-agent.md`.
 
 ## Cadence & rotation
 
@@ -33,17 +33,34 @@ walkthroughs** and **lessons-learned** pieces — to the site's Azure section.
 
 ## Topic backlog (edit freely)
 
-Pull from here, then move shipped items to the running log. Add new ideas any time.
+Pull the **first unshipped** item that is not already in the running log, then move it
+to the log when the PR is open. Alternate `how-to` / `lessons-learned` against the most
+recent shipped post (latest shipped is `how-to`, so the next post is `lessons-learned`).
 
+### Still queued (from the original list)
+
+- lessons-learned: Landing Zone management-group design that survives reorgs
 - how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
+- lessons-learned: Migrating to Azure Container Apps from App Service
 - how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
-- how-to: Workload identity federation for GitHub Actions → Azure (no secrets)
+- lessons-learned: What changed moving to Azure Distributed SQL (DSQL)
+- how-to: Workload identity federation for GitHub Actions → Azure (no stored secrets)
+- lessons-learned: Private endpoint DNS that still resolved to the public IP
 - how-to: Private endpoints + Private DNS for PaaS (Storage / Key Vault)
 - how-to: Cost guardrails — budgets, anomaly alerts, and tag policies
-- lessons-learned: Bicep module registry at scale (already shipped — see log)
-- lessons-learned: Landing Zone management-group design that survives reorgs
-- lessons-learned: Migrating to Azure Container Apps from App Service
-- lessons-learned: What changed moving to Aurora-style distributed SQL / Azure DSQL
+
+### Added 2026-12-07 (after the original backlog was committed)
+
+- how-to: Network Security Perimeter — Storage and Key Vault, Transition mode then Enforced
+- lessons-learned: Key Vault access policies to RBAC — what broke for existing apps
+- how-to: Deployment stacks so a platform team can update and delete what Bicep created
+- lessons-learned: Policy exemptions that outlived the incident they were for
+- how-to: AKS workload identity so a pod reads Key Vault with no secret
+- lessons-learned: Forcing private-endpoint traffic through Azure Firewall (UDR + app rules)
+- how-to: Azure DNS Private Resolver in the hub for private-endpoint names
+- lessons-learned: Cutting a workload over from service endpoints to private endpoints
+- how-to: Pin an Azure Verified Module instead of copying another hand-rolled Bicep file
+- lessons-learned: Subscription vending — what was safe to automate and what stayed manual
 
 ## Voice & style (learned preferences)
 
