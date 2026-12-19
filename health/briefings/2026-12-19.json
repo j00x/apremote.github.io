@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "title": "Daily Health Briefing",
+  "intro": "Good morning and happy Saturday! Today's digest has a longevity supplement tested on blood vessels, the \"just right\" HIIT dose for belly fat, a reminder that pelvic floor training beats Pilates for leaks, a big surgery-sparing result for HER2+ breast cancer, and a scalable way to get CBT-I for broken sleep. Most of these are small trials, so read them as encouraging signals rather than settled answers.",
+  "sections": [
+    {
+      "topic": "Anti-Aging — Vascular & Skin Supplements",
+      "icon": "sparkle",
+      "body": "Two kinds of \"aging\" studies this month: one on arteries, two on skin.\n\n- **A multi-ingredient \"longevity\" powder and blood vessels.** In a 6-month double-blind RCT from the University of Surrey (*European Heart Journal Open*, Nov 2026; 61 healthy adults over 40, NOVOS Core vs control), the supplement improved **endothelial function** (flow-mediated dilation +2.9%), lowered **arterial stiffness**, and cut **systolic blood pressure by about 6 mmHg** compared with control. Lipids didn't change. Caveats: only 43 people finished, the company supplied the product, and the study measured biomarkers rather than heart attacks or strokes.\n- **Skin from the inside.** Two small Asian RCTs found short-term skin gains from plant-extract capsules: **Cistanche + Osmanthus** (48 women aged 26–45, 28 days) improved barrier function, hydration, brightness, and dermis thickness; **Nypa fruticans + fucoidan** (61 adults, 14 days) improved skin moisture, elasticity, and puffiness. Both were short and exploratory.\n\n**Takeaway:** the blood-pressure signal is interesting, but the proven basics still apply: blood-pressure checks, movement, and sleep. Treat skin capsules as \"maybe.\"",
+      "sources": [
+        { "title": "Acute and 6-month vascular effects of a multi-component nutritional supplement: a randomized controlled trial", "publisher": "European Heart Journal Open", "url": "https://doi.org/10.1093/ehjopen/oeag157", "date": "2026-11-04" },
+        { "title": "A randomized, placebo-controlled, double-blinded clinical trial: evaluating the effects of Cistanche deserticola and Osmanthus fragrans extracts on aging-related skin conditions in healthy women", "publisher": "Frontiers in Medicine (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833583/", "date": "2026-11-20" },
+        { "title": "Evaluation of the Efficacy and Safety of Nypa fruticans Extract and Fucoidan on Skin Properties: A Randomized, Placebo-Controlled, Parallel-Design Clinical Study", "publisher": "Nutrients (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861801/", "date": "2026-12-07" }
+      ]
+    },
+    {
+      "topic": "HIIT Workouts for Women — Finding the Right Dose",
+      "icon": "bolt",
+      "body": "New this month: evidence that **more HIIT isn't always better**, plus a fair comparison with yoga.\n\n- **The visceral-fat \"sweet spot.\"** In an 8-week RCT (*J Sports Sci Med*, Dec 2026; 72 young women with overweight/obesity, cycling 4-min hard / 3-min easy at 90% VO₂peak, 4×/week), moderate-to-high doses cut deep **belly (visceral) fat**, but the benefit **peaked around 7 intervals per session** and then tapered off at the heaviest workloads. The lowest dose did nothing.\n- **HIIT vs Hatha yoga after menopause.** In a 12-week trial of 161 postmenopausal women (*Menopause*, Nov 2026), **both** improved body composition about equally. In the main analysis, yoga only improved walking speed more; in completers, it also built more muscle and grip strength.\n- **At-home intervals.** A small secondary analysis (35 postmenopausal women) found **equipment-free home HIIT, 3×20 min/week**, lowered fasting insulin. Adding Mediterranean-diet advice also lowered diastolic blood pressure.\n\n**Try:** 2 interval sessions a week plus 1–2 yoga or strength days. That mix covers heart, fat, *and* muscle.",
+      "sources": [
+        { "title": "Dose-Response Effects of High-Intensity Interval Training on Visceral Adiposity in Young Women with Overweight or Obesity", "publisher": "J Sports Sci Med (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826521/", "date": "2026-12-01" },
+        { "title": "High-intensity interval training versus Hatha Yoga for postmenopausal women on body composition, sarcopenia and dynapenia: a randomized parallel arm clinical trial", "publisher": "Menopause", "url": "https://doi.org/10.1097/gme.0000000000002939", "date": "2026-11-24" },
+        { "title": "Cardiometabolic Responses to Home-Based Interval Training with or Without Mediterranean-Style Dietary Advice in Postmenopausal Women: A Secondary Analysis of a Randomised Controlled Trial", "publisher": "PMC", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861532/", "date": "2026-12-04" }
+      ]
+    },
+    {
+      "topic": "Pelvic Floor Exercises — Targeted Training Wins",
+      "icon": "anchor",
+      "body": "If leaks with coughs, sneezes or jumps (**stress urinary incontinence**) are the issue, the newest trials point the same way: **do the specific squeezes.**\n\n- **PFMT vs Pilates (*Int Urogynecol J*, Oct 2026; 105 women).** After 12 supervised sessions over 6 weeks, **pelvic floor muscle training** cut leak impact scores by **4.4 points vs 0.7** for Pilates. That held even when the Pilates instructor cued pelvic floor contractions. PFMT also roughly quadrupled gains in squeeze pressure.\n- **Postmenopausal women (*J Bodyw Mov Ther*, Nov 2026; 24 women).** In this small trial, PFMT built more **strength** than cued mat Pilates and may have reduced **night-time bathroom trips**. Leak severity was similar between groups, so the authors call the results preliminary.\n- **Good teaching matters.** In a Nepalese RCT (150 women; conference abstract), a solid **education session plus pamphlet** improved symptoms as much as adding supervised classes, which suggests learning the technique correctly is a big part of the benefit.\n\n**Takeaway:** keep Pilates for core and posture, but add dedicated squeeze sets (e.g., 3×10 slow holds daily). A pelvic floor physio can check your technique.",
+      "sources": [
+        { "title": "Pelvic Floor Muscle Training Outperforms Pilates in Women with Stress Urinary Incontinence: A Randomized Controlled Trial", "publisher": "Int Urogynecol J", "url": "https://link.springer.com/article/10.1007/s00192-026-06900-4", "date": "2026-10-15" },
+        { "title": "Pelvic floor muscle training versus mat pilates with pelvic floor muscle contraction cueing in postmenopausal women with stress urinary incontinence: A randomized controlled trial", "publisher": "J Bodyw Mov Ther", "url": "https://doi.org/10.1016/j.jbmt.2026.11.005", "date": "2026-11-10" },
+        { "title": "The effect of Pelvic Floor Muscle Training for Urinary Incontinence in Nepalese women – an assessor blinded randomized controlled trial", "publisher": "Continence (abstract)", "url": "https://doi.org/10.1016/j.cont.2026.102806", "date": "2026" }
+      ]
+    },
+    {
+      "topic": "Breast Cancer (HER2+) — Less Surgery & Mind-Body Support",
+      "icon": "ribbon",
+      "body": "Two results to **bring to your oncology team**, not to act on alone.\n\n- **Skipping breast surgery after a complete response (JCOG1806 / AMATERAS-BC, SABCS 2026).** In this Japanese single-arm phase 3 trial, women with small, node-negative **HER2+** tumors received chemo + trastuzumab/pertuzumab. Those whose tumor fully disappeared on **both ultrasound and MRI** (57%) skipped surgery and had radiation instead. **3-year distant-metastasis-free survival was 98.5%** and local recurrence was 2.6%, which met the trial's goal. This is a select group and not yet standard practice outside trials.\n- **Mind-body program for endocrine-therapy side effects (*Support Care Cancer*, Dec 2026).** In the German **MICOM** RCT (68 women with stage I–III breast cancer on hormone therapy), 11 weekly sessions of mindfulness, yoga, nutrition, self-care and **ear acupuncture** reduced menopausal symptoms, fatigue, stress, anxiety, and depression versus usual care. Women kept taking their medication just as well.\n- **A caution:** a small sham-controlled pilot of **electroacupuncture** for taxane nerve pain found **no benefit** over sham at 12 weeks.\n\n**TP53:** no notable new TP53-specific results turned up this week.",
+      "sources": [
+        { "title": "Omission of Breast Surgery in HER2-Positive Primary Breast Cancer Achieving Clinical Complete Response After Anti-HER2-Based Therapy: Primary Results From the AMATERAS-BC Prospective Phase III Trial (JCOG1806)", "publisher": "SABCS 2026", "url": "https://sabcs.org/events/2026/general-session-2-2/", "date": "2026-12" },
+        { "title": "Effects of Mind-Body Medicine on endocrine therapy-related side effects in women with breast cancer: a randomized controlled trial", "publisher": "Support Care Cancer (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820392/", "date": "2026-12-01" },
+        { "title": "Electroacupuncture for early management of taxane-induced peripheral neuropathy in patients with breast cancer: results of a randomised, sham-controlled pilot trial", "publisher": "Support Care Cancer (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833879/", "date": "2026-12-03" }
+      ]
+    },
+    {
+      "topic": "Sleep — CBT-I in Steps & Gentle Supplements",
+      "icon": "moon",
+      "body": "**CBT-I** (cognitive behavioral therapy for insomnia) is still the first-line fix for broken sleep, and it's getting easier to access.\n\n- **Stepped-care, phone-first CBT-I (*Sleep Medicine*, Dec 9, 2026).** In a Hong Kong RCT of 292 stressed teachers, everyone started with an online workshop. Those still struggling moved up to a 6-week CBT-I app, then group sessions if needed. At 9 months, clinical insomnia dropped **from 86% to 26%**, compared with 90% to 56% in the education-only group. Sleep diaries showed less time awake at night. Wrist trackers showed little change, so the gains were mostly self-reported.\n- **Supplements with modest RCT support (2025):** **magnesium bisglycinate** (250 mg elemental magnesium before bed, 155 adults) gave a *small* improvement in insomnia scores, possibly more in people who eat little magnesium. **Saffron extract** (20–30 mg/day, 165 adults) improved insomnia and stress scores over 4 weeks.\n- **Watch this space:** a new crossover trial ([NUTRISLEEP](https://clinicaltrials.gov/study/NCT07982520)) is testing whether a **soluble fiber** supplement reduces night-time waking.\n\n**Tonight:** if you try a supplement, pick **one**, give it 4 weeks, and pair it with a fixed wake-up time.",
+      "sources": [
+        { "title": "Stepped-care eHealth CBT-I for schoolteachers with sleep disturbance and psychological distress: A randomized controlled trial", "publisher": "Sleep Medicine", "url": "https://doi.org/10.1016/j.sleep.2026.109431", "date": "2026-12-09" },
+        { "title": "Magnesium Bisglycinate Supplementation in Healthy Adults Reporting Poor Sleep: A Randomized, Placebo-Controlled Trial", "publisher": "Nat Sci Sleep", "url": "https://doi.org/10.2147/NSS.S524348", "date": "2025-08-29" },
+        { "title": "Effect of a saffron extract on sleep quality in adults with moderate insomnia: A decentralized, randomized, double-blind, placebo-controlled trial", "publisher": "Sleep Medicine: X (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12281372/", "date": "2025-07-09" }
+      ]
+    }
+  ]
+}
