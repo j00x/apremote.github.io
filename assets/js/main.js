@@ -31,6 +31,13 @@
         io.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12 });
-  revealables.forEach(function (el) { io.observe(el); });
+  }, { threshold: 0 });
+  revealables.forEach(function (el) {
+    // Tall articles never reach a fractional threshold on first paint.
+    if (el.getBoundingClientRect().height > window.innerHeight) {
+      el.classList.add("is-visible");
+      return;
+    }
+    io.observe(el);
+  });
 })();
