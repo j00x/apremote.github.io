@@ -5,7 +5,7 @@
 > learned over time. When something durable changes (a new preference, a published topic, a
 > correction), update the relevant section here so future runs stay consistent.
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-21_
 
 ## Who this is for
 
@@ -37,10 +37,10 @@ Each line is the post for that **Monday**. Take the dated item for the current w
 and do not write a second post in the same week. Move the line to the running log when
 the review PR is open.
 
-The latest shipped post is `lessons-learned` (2026-12-07), so the queue starts with
-`how-to` and then alternates.
+The latest shipped post is `how-to` (2026-12-21), so the next post is
+`lessons-learned`. The 2026-12-14 hub-and-spoke how-to was delayed and shipped
+on 2026-12-21; take the oldest unshipped Monday still on this backlog.
 
-- **2026-12-14** — how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
 - **2026-12-21** — lessons-learned: Migrating to Azure Container Apps from App Service
 - **2026-12-28** — how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
 - **2027-01-04** — lessons-learned: What changed moving to Azure Distributed SQL (DSQL)
@@ -94,6 +94,8 @@ The latest shipped post is `lessons-learned` (2026-12-07), so the queue starts w
 
 ## Running log (append shipped posts here)
 
+- **2026-12-21** — `how-to`: "Hub-and-Spoke Networking with Bicep: Azure Firewall and Peering"
+  (`_posts/2026-12-21-hub-spoke-networking-bicep.md`). Catch-up for the missed 2026-12-14 backlog slot.
 - **2026-12-07** — `lessons-learned`: "Lessons Learned: Landing Zone Management Groups That Survive Reorgs"
   (`_posts/2026-12-07-landing-zone-management-groups-survive-reorgs.md`).
 - **2026-06-20** — `how-to`: "Azure Landing Zones: A Pragmatic Quickstart"
