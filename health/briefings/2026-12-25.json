@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-25",
+  "title": "Daily Health Briefing",
+  "intro": "Good morning, and Merry Christmas! Today's digest covers your five topics. Highlights: two new double-blind anti-wrinkle creams (one works on the same mTOR pathway as rapamycin), a December meta-analysis in the journal Menopause showing high-intensity and impact training builds bone after menopause, a 26-point evidence summary on how to do pelvic floor training for prolapse, a large trial in which a digital insomnia program helped women after cancer (61% had breast cancer), and an expert look at why menopausal night waking is about more than hot flashes. Sources are linked below each section. This is for information only, so please talk with your clinician before acting on any of it, especially anything you'd add during cancer treatment.",
+  "sections": [
+    {
+      "topic": "Anti-Aging — New Wrinkle Creams, a Topical mTOR Blocker & Creatine",
+      "icon": "sparkle",
+      "body": "This week's news is mostly about **topicals**, plus a useful creatine update for staying strong.\n\n- **DG-9 cream for crow's feet** (*J Cosmet Dermatol*, Dec 22). In a randomized, double-blind, placebo-controlled trial, **44 adults** applied a 0.3% cream of DG-9 (a new ceramide-derived ingredient) or placebo twice daily for **12 weeks**. DG-9 significantly improved under-eye wrinkle depth, roughness and dermatologist-rated severity, with no treatment-related side effects. Lab work suggested it raises type I collagen and lowers MMP-1, a collagen-breaking enzyme. Caveat: exploratory study with no single pre-set primary endpoint.\n- **A topical mTORC1 blocker (RLX-201).** In a 12-week randomized, double-blind, vehicle-controlled study of **47 women with moderate-to-severe photoaging**, RLX-201 improved firmness, elasticity and sagging versus the plain base cream, starting as early as week 2. It targets the same growth pathway as rapamycin, one of the most studied longevity drugs, but on the skin. The study did not measure senescent (\"zombie\") cells directly, and it is small and early.\n- **Hyaluronic acid + peptide combo** (*Cosmetics*, Dec 2). Two 28-day split-face studies in **women aged 50–55** found a tiny-molecule hyaluronic acid (Oligo-HA) plus palmitoyl pentapeptide-4 (Matrixyl) beat either ingredient alone on wrinkles, elasticity and firmness, even at half the dose of each. Short, participant-blinded only, and run by a contract lab that knew the formulas.\n- **Why retinaldehyde works** (*Dermatol Ther*, Dec 22). A 2-month study of a retinaldehyde cream improved crow's feet and roughness, and skin-protein analysis showed stronger barrier and renewal signals and less inflammation in the deeper skin. It is a manufacturer-linked, open-label study, but it supports retinoids staying the backbone of an anti-aging routine.\n- **Creatine + strength training** (*Front Nutr*, Dec 7). A meta-analysis of randomized trials in middle-aged and older adults found adding creatine to resistance training improved **sit-to-stand performance** more than training plus placebo (moderate effect, low variability between studies). Evidence for walking, balance and falls is still thin. A small double-blind trial in older adults (*JISSN*, Dec 1) also saw memory and inhibitory-control gains only in the creatine group, but no clear between-group differences.\n- **Watch for:** the Copenhagen **Fisetin LOW** trial (128 adults 50+, senolytic fisetin vs placebo, inflammation marker suPAR) finished in December, results not yet posted.\n\n**Practical takeaway:** a nightly retinoid plus daily sunscreen is still the proven core. New actives like DG-9 or peptide combos are reasonable add-ons, not replacements. If you lift weights, creatine monohydrate (typically 3–5 g/day) is one of the best-supported supplements for keeping functional strength.",
+      "sources": [
+        {
+          "title": "DG-9 (ethylhexanamide serinol) 0.3% cream improves periorbital wrinkles: a randomized, double-blind, placebo-controlled trial",
+          "publisher": "J Cosmet Dermatol (Wiley)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.71395",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Topical mTORC1 inhibitor RLX-201 improves skin function in a small clinical trial (summary of open-access RCT, n=47)",
+          "publisher": "Skincare.nz",
+          "url": "https://skincare.nz/2026/12/05/topical-mtorc1-inhibitor-rlx-201-improves-skin-function-in-a-small-clinical-trial/",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Hyaluronic acid enhances the anti-aging effect of palmitoyl pentapeptide-4 by supporting collagen expression and organization",
+          "publisher": "Cosmetics (MDPI)",
+          "url": "https://www.mdpi.com/2079-9284/13/6/342",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Exploring proteomic changes underlying the clinical anti-aging benefits of a retinaldehyde-containing dermocosmetic cream",
+          "publisher": "Dermatology and Therapy",
+          "url": "https://www.springermedicine.com/skin-wrinkling/containing/exploring-proteomic-changes-underlying-the-clinical-anti-aging-b/54128430",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: systematic review and meta-analysis",
+          "publisher": "Frontiers in Nutrition",
+          "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1936501/full",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Cognitive stimulation, concurrent training and creatine supplementation on cognition and strength in older adults",
+          "publisher": "JISSN / PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836700/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Longevity trials tracker (Fisetin LOW, NCT07195318)",
+          "publisher": "Future Human Wiki",
+          "url": "https://futurehumanwiki.com/wiki/longevity-trials-tracker",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "topic": "HIIT Workouts for Women — Building Bone & Matching the Workout to the Goal",
+      "icon": "bolt",
+      "body": "Fewer brand-new HIIT trials this week, but two December reviews help answer *what kind* of hard training to do, and *why*, especially around menopause.\n\n- **High-intensity and impact training builds bone after menopause** (*Menopause*, Dec 2026). A systematic review and meta-analysis of **8 randomized trials (379 women)** found high-intensity, impact and strength training produced small but significant **bone mineral density gains at the hip (femoral neck) and lumbar spine** in postmenopausal women. No significant effect was seen in the two premenopausal trials, possibly because the protocols weren't demanding enough. This matters because steady moderate cardio alone does little for bone.\n- **Pick the intensity for the goal** (*Healthcare*, Dec 4). A narrative review of randomized trials and network meta-analyses in postmenopausal women concluded that **no single workout wins everywhere**. **HIIT** gave fitness gains similar to or larger than moderate cardio in less time and ranked high for blood-vessel health; **steady moderate cardio** was the most consistent for **lowering blood pressure**, especially with hypertension; **resistance training** was the most reliable for **strength and lean mass** (light and heavy loads gave similar strength gains in small trials); and **combined training** offered the broadest single-program benefit.\n- **Perimenopause as a \"window\".** A 2026 review in *Translational Exercise Biomedicine* argues HIIT is a strategic fit for perimenopause, when cardiometabolic risk starts climbing and time is short, though it calls this a hypothesis needing dedicated trials.\n- **Watch for:** a University of Toronto randomized trial (NCT06744517) testing whether sprint intervals done in the **follicular vs luteal phase** of the menstrual cycle change results has finished. Results are not yet posted.\n\n**Try:** 2 HIIT sessions a week (e.g. 4–6 × 1-minute hard efforts), 2 resistance sessions, and some **impact work** such as jumps, skipping or stair bounding if your joints and pelvic floor allow. Build up gradually, and check with your clinician first if you have osteoporosis or heart risk factors.",
+      "sources": [
+        {
+          "title": "A systematic review and meta-analysis of the effects of high-intensity, impact and strength training on bone mineral density in women before and after menopause",
+          "publisher": "Menopause",
+          "url": "https://doi.org/10.1097/GME.0000000000002839",
+          "date": "2026-12"
+        },
+        {
+          "title": "Exercise intensity and modality in postmenopausal women: a narrative review of vascular function, blood pressure, cardiorespiratory fitness, muscular strength, and mood",
+          "publisher": "Healthcare (MDPI) / PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859592/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Exercise during perimenopause: a window of opportunity for cardiometabolic disease prevention",
+          "publisher": "Translational Exercise Biomedicine",
+          "url": "https://doi.org/10.1515/teb-2026-0010",
+          "date": "2026-06-02"
+        },
+        {
+          "title": "Influence of menstrual cycle phase on adaptations to sprint interval training (NCT06744517)",
+          "publisher": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT06744517",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "topic": "Pelvic Floor Exercises — An Evidence-Based Recipe for Prolapse",
+      "icon": "anchor",
+      "body": "Today's focus is **pelvic organ prolapse** (the bladder, uterus or rectum sagging into the vagina), which affects over 40% of postmenopausal women to some degree.\n\n- **26 recommendations in one place** (*J Int Med Res*, Dec 1). An evidence summary pooled 7 guidelines, 9 systematic reviews and other high-level sources on pelvic floor muscle training (PFMT) for prolapse. Its key points follow in the next four bullets.\n- **The routine:** squeeze and lift, **hold 8–10 seconds**, then fully relax for the same time; **10–30 reps per set, 3 sets a day, 3–4 days a week**, in any position. Progress gradually, breathe out during effort (don't hold your breath and bear down), and stop if you get pain or worse symptoms.\n- **How long:** for mild-to-moderate prolapse (POP-Q stage I–II), **supervised PFMT for at least 16 weeks**. Women with weak muscles (strength below grade 3) need professional supervision for at least 3 months.\n- **Don't make stopping your urine stream a routine exercise.** Repeatedly interrupting urination can interfere with normal bladder emptying; it's only useful once, to find the muscles.\n- **Extra help:** biofeedback, vaginal weights or electrical stimulation can help women who struggle to feel the right contraction.\n- **Predicting who responds after childbirth** (*Front Med*, Dec 11). In a retrospective study of **147 postpartum women with early anterior-wall prolapse** treated with Kegels plus magnetic and electrical stimulation, having stress incontinence as well did **not** reduce how much women improved. Baseline pelvic floor muscle recordings (surface EMG) predicted response better than clinical factors alone. Observational, so treat it as hypothesis-generating.\n- **New trials:** *PF-BALANCE* (NCT07978009, Istanbul) will test whether adding **Otago-style strength and balance exercises** to biofeedback PFMT helps **women 65+** with stress incontinence, and also reduces fall risk. A Turkish trial of **weekly phone check-ins** to support home pelvic floor exercises in new mothers (NCT07228806) has finished.\n\n**Practical takeaway:** if you feel heaviness or a bulge, a **4-month supervised program** with a pelvic health physiotherapist is the evidence-backed first step. Longer 8–10-second holds build the endurance that supports organs, not just quick squeezes.",
+      "sources": [
+        {
+          "title": "Evidence summary of pelvic floor muscle training for the prevention and treatment of pelvic organ prolapse in women",
+          "publisher": "J Int Med Res / PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852361/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Efficacy of multimodal pelvic floor rehabilitation in postpartum prolapse with or without stress urinary incontinence",
+          "publisher": "Frontiers in Medicine",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1982648/full",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "EMG biofeedback-assisted PFMT with strengthening and balance exercises in older women with urinary incontinence (PF-BALANCE, NCT07978009)",
+          "publisher": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07978009",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Effectiveness of telerehabilitation on pelvic floor dysfunction in postpartum women (NCT07228806)",
+          "publisher": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07228806",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "topic": "Breast Cancer (HER2+, TP53) — Digital Sleep Therapy, Spa Therapy & Protecting the Heart",
+      "icon": "ribbon",
+      "body": "Most December integrative-oncology news is about **living better during and after treatment**, not replacing it.\n\n- **Digital CBT for insomnia works after cancer** (*Ann Oncol*, Dec 2026, late-breaking). The *Sleepio After Cancer* trial randomized **308 women** with current or past cancer (**61% breast cancer**, 85% postmenopausal) to the Sleepio app or sleep-hygiene education. At 24 weeks, insomnia improved far more with the app (large effect), and **27% vs 12%** reached remission (62% vs 19% among women who completed it). Fatigue, depression, anxiety and **hot-flash interference** also improved. Benefits held regardless of cancer type or hormone therapy. Only 40% finished all six sessions, so engagement matters.\n- **Spa therapy for aches on hormone therapy** (*Support Care Cancer*, Dec 15). In a randomized trial of **84 women on adjuvant endocrine therapy** (relevant if your tumor is HER2+ and hormone-receptor-positive), a month of 12 mineral-water baths plus water exercise reduced joint pain and fatigue and improved sleep and mood versus usual care. **Most gains faded by 6 months**, so maintenance sessions may be needed.\n- **Heart protection during trastuzumab: still unproven.** A December systematic review and network meta-analysis of **20 randomized trials** of exercise, nutrition and psychological programs during potentially heart-damaging cancer therapy found the evidence **insufficient to say which approach best protects heart pumping function**. A Chinese herbal formula (Roukou Wuwei pill) protected the heart from doxorubicin + trastuzumab, but **only in rats**. Exercise remains worthwhile for fitness and fatigue.\n- **Metformin + plant compounds: lab-only.** A Dec 3 review of 21 experimental studies found some metformin pairings (gallic acid, silibinin, caffeic acid) were synergistic in breast cancer cells, but others were neutral or **antagonistic**. All evidence is preclinical, so don't self-combine.\n- **TP53 and trastuzumab resistance.** In a 315-patient Chinese cohort followed about 9 years, tumors that resisted adjuvant trastuzumab had more **TP53/NOTCH pathway alterations** and fewer tumor-infiltrating immune cells. The TP53 pathway finding did not replicate in an external dataset, but a 15-gene signature that includes these changes did predict recurrence. This may help future treatment intensification decisions.\n\n**Practical takeaway:** if sleep is a struggle after treatment, ask about **digital CBT-I**; it now has strong trial evidence in women with breast cancer. Keep any herbal or supplement plans visible to your oncology team, because cardioprotection and drug interactions are still poorly studied.",
+      "sources": [
+        {
+          "title": "LBA91 Digital cognitive behavioural therapy for insomnia in women with cancer: the Sleepio After Cancer (SAC) randomised controlled trial",
+          "publisher": "Annals of Oncology",
+          "url": "https://www.annalsofoncology.org/article/S0923-7534(26)06868-7/fulltext",
+          "date": "2026-12"
+        },
+        {
+          "title": "Spa therapy for improving well-being and quality of life in breast cancer survivors on adjuvant endocrine therapy: a randomized controlled trial",
+          "publisher": "Supportive Care in Cancer",
+          "url": "https://link.springer.com/article/10.1007/s00520-026-11593-y",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Effects of non-pharmacological interventions on cardiac function in patients receiving potentially cardiotoxic cancer therapy: systematic review and network meta-analysis",
+          "publisher": "OSF Registries",
+          "url": "https://doi.org/10.17605/osf.io/x2w6g",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Effect of Roukou Wuwei pill on doxorubicin/trastuzumab-induced cardiotoxicity (rat model)",
+          "publisher": "J Tradit Chin Med Sci",
+          "url": "https://doi.org/10.1016/j.jtcms.2026.11.001",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Phytochemical-metformin combinations in breast cancer: a comprehensive review of mechanistic insights and therapeutic strategies",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148439/",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Integrating genomic mutations and tumor-infiltrating lymphocytes improves prediction of response to trastuzumab-based adjuvant therapy in HER2-positive breast cancer",
+          "publisher": "PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12462396/",
+          "date": "2025"
+        }
+      ]
+    },
+    {
+      "topic": "Sleep — Night Waking Beyond Hot Flashes, Lavender & Getting CBT-I to Stick",
+      "icon": "moon",
+      "body": "For broken, restless sleep, this week's evidence points at **finding the actual cause** and **sticking with** behavioral therapy.\n\n- **Night waking in menopause is not just hot flashes (International Menopause Society symposium, Dec 22).** Experts reviewed home-monitoring studies: waking coincided with **78% of objectively measured hot flashes**, yet hot flashes account for only about **a quarter of time awake after falling asleep** on average, and **40–45% of menopausal women with no hot flashes** still report poor sleep. Sleep apnea, mood, pain and lifestyle all contribute, so treatment should be individualized rather than \"just treat the flushes.\"\n- **Lavender aromatherapy** (*Brain Behav*, Nov 23). A meta-analysis of **15 randomized trials** found inhaled lavender essential oil improved Pittsburgh sleep-quality scores, with larger benefits in **people 40+** and with **15–30 days** of use. Certainty is low (very different studies and possible publication bias), but it's cheap and low-risk as an add-on.\n- **Digital CBT-I helps when it fits the problem.** In women after cancer, the Sleepio app produced large, lasting improvements (see the breast cancer section).\n- **But an off-the-shelf app can miss** (*Eur J Pain*, Dec 10). In a randomized trial of 80 adults with **fibromyalgia** (94% women), the same unmodified app **did not improve insomnia or quality of life** over 12 months, and fewer than half finished. Participants said it didn't address their pain-driven sleep problems.\n- **Drinking doesn't block the benefit** (*J Sleep Res*, Dec 16). In **1,721 Norwegian adults**, automated digital CBT-I worked **regardless of alcohol use**, though it didn't reduce drinking.\n- **Restless legs and blood pressure** (*SLEEP Advances*, Dec 15). In 1,812 middle-aged adults from the CARDIA study, about 5% had restless legs syndrome, **more often women**. **Hypertension was linked to 70% higher odds of RLS**, and repeated high readings over years carried similar risk. This is an association, not proof of cause, but it's worth checking both if you have restless legs.\n\n**Practical takeaway:** if you wake repeatedly, track *when* and *why* (hot flash, bathroom, leg discomfort, snoring partner, worry) for a week and bring it to your clinician. CBT-I is first-line, and a program **tailored to your main cause** works best. Lavender inhalation is a reasonable, gentle extra.",
+      "sources": [
+        {
+          "title": "Sleep and menopause: unravelling the complexity (International Menopause Society symposium review)",
+          "publisher": "European Medical Journal",
+          "url": "https://www.emjreviews.com/en-us/amj/reproductive-health/symposium/sleep-and-menopause-unravelling-the-complexity/",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Effects of lavender essential oil on people with sleep disorders: a systematic review and meta-analysis",
+          "publisher": "Brain and Behavior / PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793688/",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Digital cognitive behavioural therapy for insomnia in fibromyalgia: a randomized controlled trial",
+          "publisher": "European Journal of Pain",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejp.70476",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Alcohol use and digital CBT for insomnia: moderation and mediation analyses of a large-scale RCT",
+          "publisher": "Journal of Sleep Research",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.70544",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Correlates of restless legs syndrome in middle-aged adults: the CARDIA Sleep Study",
+          "publisher": "SLEEP Advances",
+          "url": "https://academic.oup.com/sleepadvances/advance-article/doi/10.1093/sleepadvances/zpag142/9244542",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
