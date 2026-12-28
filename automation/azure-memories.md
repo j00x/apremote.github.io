@@ -100,7 +100,8 @@ opened, so they are not on `main`):
 ## Running log (append shipped posts here)
 
 - **2026-12-28** — `how-to`: "Azure Policy as Code: Ship Guardrails Through Pull Requests"
-  (`_posts/2026-12-28-azure-policy-as-code-pipeline.md`).
+  (`_posts/2026-12-28-azure-policy-as-code-pipeline.md`). Review PR could not be opened
+  (GitHub App `createPullRequest` 403). Branch: `azure/policy-as-code-pipeline-2026-12-28`.
 - **2026-12-07** — `lessons-learned`: "Lessons Learned: Landing Zone Management Groups That Survive Reorgs"
   (`_posts/2026-12-07-landing-zone-management-groups-survive-reorgs.md`).
 - **2026-06-20** — `how-to`: "Azure Landing Zones: A Pragmatic Quickstart"
