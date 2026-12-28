@@ -5,7 +5,7 @@
 > learned over time. When something durable changes (a new preference, a published topic, a
 > correction), update the relevant section here so future runs stay consistent.
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-28_
 
 ## Who this is for
 
@@ -40,9 +40,14 @@ the review PR is open.
 The latest shipped post is `lessons-learned` (2026-12-07), so the queue starts with
 `how-to` and then alternates.
 
+Unmerged drafts from earlier Mondays (posts exist on branches; review PRs were never
+opened, so they are not on `main`):
+- **2026-12-14** — how-to hub-and-spoke on `azure/hub-spoke-azure-firewall`
+- **2026-12-21** — lessons-learned Container Apps on `azure/container-apps-from-app-service-2026-12-21`
+  (duplicate unused branch: `azure/hub-spoke-bicep-2026-12-21`)
+
 - **2026-12-14** — how-to: Hub-and-spoke networking with Bicep (Azure Firewall + peering)
 - **2026-12-21** — lessons-learned: Migrating to Azure Container Apps from App Service
-- **2026-12-28** — how-to: Policy-as-code pipeline (deploy Azure Policy via GitHub Actions / Bicep)
 - **2027-01-04** — lessons-learned: What changed moving to Azure Distributed SQL (DSQL)
 - **2027-01-11** — how-to: Workload identity federation for GitHub Actions → Azure (no stored secrets)
 - **2027-01-18** — lessons-learned: Private endpoint DNS that still resolved to the public IP
@@ -94,6 +99,8 @@ The latest shipped post is `lessons-learned` (2026-12-07), so the queue starts w
 
 ## Running log (append shipped posts here)
 
+- **2026-12-28** — `how-to`: "Azure Policy as Code: Ship Guardrails Through Pull Requests"
+  (`_posts/2026-12-28-azure-policy-as-code-pipeline.md`).
 - **2026-12-07** — `lessons-learned`: "Lessons Learned: Landing Zone Management Groups That Survive Reorgs"
   (`_posts/2026-12-07-landing-zone-management-groups-survive-reorgs.md`).
 - **2026-06-20** — `how-to`: "Azure Landing Zones: A Pragmatic Quickstart"
