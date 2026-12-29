@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "title": "Daily Health Briefing",
+  "intro": "Good morning! Today's digest covers the safety record of rapamycin-type longevity drugs, the HIIT \"sweet spot\" for belly fat, a reassuring result for plain Kegels, a big HER2+ trial where some women safely skipped surgery, and lavender for sleep. Informational only, so please talk through anything you'd act on with your clinician.",
+  "sections": [
+    {
+      "topic": "Anti-Aging — Supplements, Devices & Regimens",
+      "icon": "sparkle",
+      "body": "This week's anti-aging research brings one longevity-drug safety check and one gentler skin procedure.\n\n- **Rapamycin-type drugs (mTOR inhibitors).** A meta-analysis in the *Journal of Drugs in Dermatology* pooled **5 RCTs (2,294 adults aged 40+)** of rapamycin, everolimus and RTB101. These drugs improved vaccine response, reduced respiratory infections and **did not increase adverse events** (RR 0.99) or serious adverse events (RR 0.87). In women, rapamycin also improved lean mass and pain. *Caveat:* the trials were short and measured immune markers, not longer life. These are prescription drugs, so they're a conversation for your doctor, not something to buy online.\n- **Enlarged pores: plasma vs. laser.** In a small (20-patient) evaluator-blinded RCT, **plasma skin regeneration** reduced pore counts as well as a 1064 nm picosecond fractional laser did. It caused **less pain, shorter redness and swelling, and no hyperpigmentation**.\n\n**Takeaway:** the safety signal for mTOR drugs is encouraging but early. For skin, gentler energy devices can match lasers with less downtime.",
+      "sources": [
+        { "title": "mTOR Inhibitors for Healthspan Extension: A Meta-Analysis of Randomized Trials", "publisher": "J Drugs Dermatol (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43123800/", "date": "2026-12-01" },
+        { "title": "Comparison of Plasma Skin Regeneration Treatment and 1064 nm Picosecond Fractional Laser in Asian Enlarged Pores: A Prospective, Randomized, Controlled Evaluator-Blinded Trial", "publisher": "Skin Res Technol (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43171278/", "date": "2026-12" }
+      ]
+    },
+    {
+      "topic": "HIIT Workouts for Women",
+      "icon": "bolt",
+      "body": "Two new papers ask how much HIIT is enough.\n\n- **There's a sweet spot for belly fat.** In an 8-week RCT, 72 young women with overweight or obesity cycled at 90% of peak capacity in 4-minute-on, 3-minute-off intervals, 4 times a week, at five different workloads. **Visceral (deep belly) fat** dropped at every workload above the lowest, but the curve was **U-shaped**: the largest loss came at about **7 intervals per session**, and doing more didn't add benefit. Diets were unchanged.\n- **Cholesterol after menopause.** A network meta-analysis of **70 RCTs (3,323 postmenopausal women)** found that mind-body exercise, water exercise, **HIIT**, resistance and aerobic training all lowered LDL cholesterol. The biggest effect came at about 810 MET-min/week, which is roughly 2 hours of vigorous or 3½ hours of moderate activity a week. The authors say the rankings between exercise types are still uncertain.\n\n**Try:** up to 4 sessions a week of about 6–8 hard intervals. Past that point, more effort doesn't clearly pay off.",
+      "sources": [
+        { "title": "Dose-Response Effects of High-Intensity Interval Training on Visceral Adiposity in Young Women with Overweight or Obesity", "publisher": "J Sports Sci Med (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43129369/", "date": "2026-12" },
+        { "title": "Comparative effects of different exercise modalities and doses on low-density lipoprotein cholesterol in postmenopausal women: a systematic review and pairwise, network, and dose-response meta-analysis", "publisher": "Front Physiol (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43128721/", "date": "2026-11-18" }
+      ]
+    },
+    {
+      "topic": "Pelvic Floor Exercises",
+      "icon": "anchor",
+      "body": "Two new trials find that **plain pelvic floor training holds its own** against fancier programs.\n\n- **Kegels vs. Pilates after menopause.** In a 24-woman RCT, 12 weeks of supervised pelvic floor muscle training (PFMT) and mat Pilates with pelvic-floor cueing **reduced leakage severity equally**. PFMT built more **muscle strength**, and there were hints of better endurance and fewer nighttime bathroom trips. It's a small, preliminary study, but Pilates looks like a reasonable alternative if you enjoy it more.\n- **Add-ons didn't add much.** In a 45-woman RCT for stress incontinence, adding **yoga** or **whole-body vibration** (3×/week for 6 weeks) to daily PFMT gave the **same** gains in strength, symptoms and quality of life as PFMT alone. The authors call PFMT the low-cost, safe first-line choice.\n\n**Tip:** consistency matters more than equipment. A few minutes of daily squeezes and holds, with a pelvic-floor physio check that you're contracting correctly, is the core of every successful program.",
+      "sources": [
+        { "title": "Pelvic floor muscle training versus mat pilates with pelvic floor muscle contraction cueing in postmenopausal women with stress urinary incontinence: A randomized controlled trial", "publisher": "J Bodyw Mov Ther (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43200391/", "date": "2026-11-10" },
+        { "title": "Adjunctive Yoga and Whole-Body Vibration Added to Pelvic Floor Muscle Training for Stress Urinary Incontinence: Randomized Controlled Trial", "publisher": "Int Urogynecol J (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43165006/", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "topic": "Alternative & Integrative Options — Breast Cancer (HER2+, TP53)",
+      "icon": "ribbon",
+      "body": "Integrative care works best **alongside** standard treatment, not instead of it. Today's items:\n\n- **Skipping surgery after a complete response (JCO).** In Japan's **JCOG1806** trial, women with small, node-negative **HER2+** tumors received chemo plus anti-HER2 therapy. Those whose tumors disappeared on exams and imaging (195 women) **skipped surgery** and had radiation instead. **3-year distant-metastasis-free survival was 98.5%** and only 1.5% had a local recurrence. It was a single-arm trial, but it's a significant de-escalation result to ask your oncologist about.\n- **Antibiotics and HER2 therapy (mouse study).** In a *J Immunother Cancer* study in mice, antibiotics disrupted gut bacteria and **blunted anti-HER2 drugs**, including neratinib, by impairing NK immune cells. A microbiota transplant restored the response. It's early research, but it's a good reason to avoid unnecessary antibiotics during treatment.\n- **Mind-body program for endocrine-therapy side effects (RCT, 68 women).** An 11-week program combined mindfulness, yoga, nutrition and ear acupuncture. It **reduced menopausal symptoms, fatigue, stress and anxiety** and improved quality of life.\n- **Electroacupuncture for chemo neuropathy.** In a 34-patient pilot, electroacupuncture was feasible but **no better than sham**, and chemo dose intensity was actually lower in that arm.\n- **TP53 \"in-between\" variants.** A *Genet Med* review notes that inherited **TP53 Arg181** variants are linked to **early-onset breast cancer** in families without classic Li-Fraumeni syndrome. These variants are often misclassified, so they're worth raising in genetic counseling.\n\n**Discuss with your care team** before adding anything during HER2-targeted therapy.",
+      "sources": [
+        { "title": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC)", "publisher": "J Clin Oncol (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43164535/", "date": "2026-12-10" },
+        { "title": "Antibiotics disrupt therapy-sustained innate immunity and impair HER2-targeted breast cancer treatment outcomes", "publisher": "J Immunother Cancer (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43228454/", "date": "2026-12-21" },
+        { "title": "Effects of Mind-Body Medicine on endocrine therapy-related side effects in women with breast cancer: a randomized controlled trial", "publisher": "Support Care Cancer (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43113798/", "date": "2026-12-01" },
+        { "title": "Electroacupuncture for early management of taxane-induced peripheral neuropathy in patients with breast cancer: results of a randomised, sham-controlled pilot trial (EA for CIPN)", "publisher": "Support Care Cancer (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43132925/", "date": "2026-12-03" },
+        { "title": "TP53 codon Arg181: a paradigm for low-penetrance hypomorphic variants", "publisher": "Genet Med (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43116549/", "date": "2026-12-01" }
+      ]
+    },
+    {
+      "topic": "Sleep — Restless & Fragmented Sleep, Supplements",
+      "icon": "moon",
+      "body": "Today's sleep research covers one gentle aid, one gut-health angle and two reality checks.\n\n- **Lavender aromatherapy.** A meta-analysis of **15 RCTs** found that inhaling lavender essential oil improved sleep-quality scores (SMD −1.14). The benefit was larger in people **40 and older** and over **15–30 days** of use. The evidence certainty is **low**, but it's cheap and low-risk, for example a few drops on a pillow or in a diffuser.\n- **Prebiotic fiber (GOS).** In an 8-week placebo-controlled RCT in 27 female athletes, 2.75 g/day of galacto-oligosaccharide shortened colds. The GOS group's sleep scores also improved from their own baseline. *Caveat:* sleep wasn't significantly better than placebo head-to-head.\n- **\"Sleep reset\" bootcamps fade fast.** In a 34-person RCT, intensive sleep retraining after a night of sleep deprivation boosted sleep for only **1–2 nights**. By night 3, nothing lasted.\n- **Off-the-shelf sleep apps may not fit everyone.** In an 80-person RCT, an unadapted digital CBT-I program didn't help people with fibromyalgia, and engagement was poor. When pain disrupts sleep, therapist-guided or tailored CBT-I is the better bet.",
+      "sources": [
+        { "title": "Effects of Lavender Essential Oil on People With Sleep Disorders: A Systematic Review and Meta-Analysis", "publisher": "Brain Behav (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43074177/", "date": "2026-11" },
+        { "title": "Prebiotic GOS supplementation supports immunity and improves perceived sleep quality in female team sport athletes", "publisher": "J Int Soc Sports Nutr (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43216098/", "date": "2026-12-19" },
+        { "title": "Recovery Sleep After Intensive Sleep Retraining and Total Sleep Deprivation in Adults with Chronic Insomnia: Night-by-Night Analysis", "publisher": "Behav Sleep Med (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43231436/", "date": "2026-12-23" },
+        { "title": "Digital Cognitive Behavioural Therapy for Insomnia in Fibromyalgia: A Randomized Controlled Trial", "publisher": "Eur J Pain (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43164652/", "date": "2027-01" }
+      ]
+    }
+  ]
+}
