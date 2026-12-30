@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-30",
+  "title": "Daily Health Briefing",
+  "intro": "Good morning! Today's digest pulls 20 new PubMed records, all indexed in the last three weeks and none cited in earlier briefings. Highlights: a 10-year breast cancer exercise trial (BREX), a sober review of exosome skin products, a 15-minute session that teaches pelvic floor contractions, and an 84-trial network meta-analysis that ranks exercise types for sleep. Informational only — discuss anything you'd act on with a clinician.",
+  "sections": [
+    {
+      "topic": "Anti-Aging — Supplements, Devices & Regimens",
+      "icon": "sparkle",
+      "body": "Today's theme: **the evidence for some popular products lags behind the marketing**, while lifestyle keeps its place as the best-supported anti-aging tool.\n\n- **Exosome / extracellular-vesicle skin products: not proven yet.** A critical review from Geneva University Hospitals looked at **12 clinical studies** of exosome products for skin rejuvenation, hair loss and pigmentation. **Seven had no control group**, and most were small, short, or linked to the manufacturer. Two randomized trials suggested a *small, short-term extra benefit* when the full product was added to microneedling or laser, but no study showed that the vesicles themselves were responsible. A randomized pilot of laser-resurfacing recovery found **no difference** on its blinded primary outcome. Conclusion: claims of exosome-specific benefit are \"premature,\" and case reports describe serious complications after *injection*.\n- **Under-eye device (HIFES + radiofrequency).** In a multicenter single-arm study, 24 adults (mean age ~60) had four 20-minute sessions of high-intensity facial electrical muscle stimulation combined with radiofrequency. At 3 months, under-eye volume (\"bags\") fell by ~1.7 mL, crow's-feet wrinkles fell by ~29%, and dark-circle severity dropped by ~75%, with no adverse events. **Caveats:** there was no control group, and the trial was registered *after* it started (NCT07028203).\n- **NMN (NAD⁺ precursor), first human glucose data.** A randomized, placebo-controlled trial in **112 adults with type 2 diabetes** found that **300 mg/day of β-NMN for 60 days** modestly improved fasting glucose and glucose tolerance as an *add-on* to usual care. This was not a longevity trial, and the report gives few details; it is still useful human data for a heavily marketed supplement.\n- **Lifestyle as a \"senomorphic\" geroprotector.** A Loma Linda review argues that the six pillars of lifestyle medicine (diet, exercise, sleep, stress, social connection, avoiding toxins) all converge on **cellular senescence**. Direct reductions in senescence markers have been shown only for **exercise and caloric restriction**. A combined healthy lifestyle is associated with **8–11 more disease-free years**, and the benefit persists past age 75. Senolytic drugs, by contrast, are still in early-phase trials.\n\nPractical framing: spend first on sleep, training and diet. Treat exosome add-ons as optional and unproven, and check that any device result comes from a controlled trial.",
+      "sources": [
+        {
+          "title": "Exosome and extracellular vesicle-based therapies in aesthetic medicine: A critical narrative review of current clinical evidence",
+          "publisher": "PubMed — JPRAS Open",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219611/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Noninvasive Treatment of the Periorbital Area and Lower Eyelid Using HIFES and Synchronized Radiofrequency",
+          "publisher": "PubMed — Lasers Surg Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230968/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Auxiliary hypoglycemic effects of β-nicotinamide mononucleotide in hyperglycemic mice and patients with type 2 diabetes",
+          "publisher": "PubMed — Exp Clin Endocrinol Diabetes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240593/",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Targeting Cellular Senescence Through Healthy Lifestyle: How the Six Pillars of Lifestyle Medicine Modulate the Hallmarks of Aging",
+          "publisher": "PubMed — Am J Lifestyle Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255469/",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "topic": "HIIT Workouts for Women",
+      "icon": "bolt",
+      "body": "New reviews this week support HIIT as a **time-efficient** option, especially after menopause, while showing it is not the best tool for *every* goal.\n\n- **What intensity for which goal after menopause.** A narrative review of RCTs and network meta-analyses in postmenopausal women found that **no single intensity or modality wins everywhere**. **HIIT** gives fitness (VO₂) gains similar to or larger than moderate steady cardio **in less time**, and interval or combined training ranks highest for several vascular markers. **Moderate continuous cardio** is the best-supported option for **blood pressure**, especially with hypertension. **Resistance training** is best for **strength and lean mass** (light and heavy loads gave similar strength gains in small trials). For **mood**, benefits seem to level off above a moderate weekly dose. The authors suggest choosing by goal; combined programs give the broadest benefit.\n- **HIIT vs. Tai Chi for blood pressure.** A meta-analysis of 23 RCTs (1,708 adults) found that HIIT lowered systolic pressure by about **6.7 mmHg** versus no exercise, and Tai Chi by about **12 mmHg**. Neither changed diastolic pressure. Exploratory subgroups suggested HIIT worked better in **adults under 60** and in **studies with more women**. Certainty was low (high heterogeneity and no head-to-head trials).\n- **At-home, jump-based HIIT for older adults.** A German co-design study had 12 active adults (7 women) do a **12-week, three-times-weekly home plyometric protocol** (countermovement jumps, foot taps, jump lunges), building to 85–95% of max heart rate. Physical performance improved on average and 71% completed the program. Heart-rate tracking at home was unreliable, so the authors couldn't confirm the sessions truly reached HIIT intensity.\n- **HIIT after breast cancer.** A *Current Oncology Reports* review concludes that HIIT improves insulin sensitivity, lipids and body composition, and lowers inflammatory cytokines in breast cancer survivors, with possible effects on recurrence. Adherence and standard protocols are still open questions.\n\nSample week: 2× HIIT (e.g., 4–6 × 1 min hard / 2 min easy on a bike), 2× resistance, 1× steady walk or Tai Chi if blood pressure is a concern.",
+      "sources": [
+        {
+          "title": "Exercise Intensity and Modality in Postmenopausal Women: A Narrative Review of Vascular Function, Blood Pressure, Cardiorespiratory Fitness, Muscular Strength, and Mood",
+          "publisher": "PubMed — Healthcare (Basel)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173740/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Effects of Tai Chi and high-intensity interval training on blood pressure control: a systematic review and meta-analysis",
+          "publisher": "PubMed — PeerJ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43182493/",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "A participatory action research approach on the practicality and acceptability of a home-based high-intensity interval training among physically active, community-dwelling older adults",
+          "publisher": "PubMed — Eur Rev Aging Phys Act",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173392/",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "The Role of High-Intensity Interval Training in Breast Cancer Survivors: A Deep Dive into Metabolic and Inflammatory Modulation",
+          "publisher": "PubMed — Curr Oncol Rep",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158983/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "topic": "Pelvic Floor Exercises",
+      "icon": "anchor",
+      "body": "The common problem this week: **many women can't contract the pelvic floor correctly at first**, which undermines Kegels. The new research looks at how to fix that and who benefits.\n\n- **One 15-minute lesson makes a real difference.** In a randomized trial co-authored by pelvic floor researcher Kari Bø, **92 women with urinary incontinence who could *not* correctly contract their pelvic floor** (confirmed by vaginal exam) got a single 15-minute physiotherapy lesson, either **in person or online**, or no lesson. After 20 days, a correct contraction was achieved by **52% (in person)** and **36% (online)**, versus **13%** of controls. Correct *self-perception* of the contraction roughly doubled in both lesson groups. Satisfaction was above 9/10. Leakage scores didn't change meaningfully that fast, because the lesson is the *starting point* for training, not a treatment by itself.\n- **Endometriosis and painful sex.** A meta-analysis of **7 RCTs (358 women)** found that pelvic floor physiotherapy (muscle training, relaxation and breathing, manual therapy, sometimes electrotherapy) **may reduce dyspareunia** in endometriosis. The authors stress individualizing it: not every woman with endometriosis has pelvic floor dysfunction, and long-term data are lacking.\n- **Postpartum prolapse, with or without leakage.** In a retrospective study of **147 postpartum women** with early anterior-wall prolapse (POP-Q stage I–II), a combined program of Kegels plus magnetic and electrical stimulation helped women **equally whether or not they also had stress incontinence**. **Baseline contraction strength** on surface EMG was the best predictor of improvement, which supports getting assessed rather than guessing.\n\nTakeaway: if you're unsure you are doing Kegels right, even **one session with a pelvic health physiotherapist (in person or by video)** greatly raises the chance of a correct contraction.",
+      "sources": [
+        {
+          "title": "Brief face-to-face and online instruction facilitate adequate pelvic floor muscle contraction in women with urinary incontinence: a randomised trial (NCT05443074)",
+          "publisher": "PubMed — J Physiother",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251341/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Efficacy of pelvic floor physiotherapy and instrumental physical therapy on dyspareunia in women with endometriosis: systematic review and meta-analysis",
+          "publisher": "PubMed — Disabil Rehabil",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252367/",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Efficacy of multimodal pelvic floor rehabilitation in postpartum prolapse with or without stress urinary incontinence",
+          "publisher": "PubMed — Front Med (Lausanne)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246519/",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "topic": "Breast Cancer — Integrative & Alternative Approaches (HER2+, TP53)",
+      "icon": "ribbon",
+      "body": "Today's strongest item is long-term data on **physical activity after breast cancer**. Integrative approaches here are **complements** to oncologist-directed treatment, not replacements.\n\n- **BREX: 10-year follow-up of an exercise RCT.** In this Finnish trial, 573 women with early breast cancer were randomized to a year of supervised exercise or usual care. Assignment to the program alone did **not** change survival. But women who stayed most active in their leisure time (**≥32 MET-hours/week**, roughly 5+ hours of brisk walking) had **91.6% 10-year disease-free survival**, versus **82–84%** in the moderate and low groups. The analysis was adjusted for HER2 and ER status, nodes and grade. The link held (including for overall survival) in **non-obese** women but **not in obese** women: obesity was a strong prognostic factor that activity didn't offset.\n- **Exercise during chemotherapy.** A network meta-analysis of **29 RCTs** found that some exercise-based packages may ease symptoms during chemo, including home multicomponent exercise for cognitive fatigue, music plus yoga for anxiety, and Baduanjin (qigong) plus music for depression. Certainty was **low**, and no single program came out on top.\n- **Mindful self-compassion during radiotherapy.** A small three-arm RCT (45 women) found that an 8-session mindful self-compassion course **reduced stress and anxiety** versus an active control. Adding a spouse did not boost those results, though only the spouse-involved group improved in depression and sleep within the group (exploratory).\n- **HER2+ heart health.** An *Ageing Research Reviews* paper explains why **older patients are more vulnerable to trastuzumab-related heart damage** (mitochondrial and endothelial decline with age). It calls for age-specific biomarkers and surveillance, which supports cardio-oncology follow-up and exercise during HER2 therapy.\n- **HER2+ recurrence biology.** In **783 patients from the N9831 trial** (Mayo Clinic), Oncotype DX components and PAM50 subtypes predicted **early** recurrence in women treated with trastuzumab, but **no biomarker predicted late (>5-year) recurrence**. That gap matters for long-term planning.\n- **TP53:** no new human integrative trials this cycle. Mutant-p53 reactivation (APR-246 and natural compounds) remains preclinical or early-phase. Ask about **clinical trial matching** if a TP53 variant is on a tumor or germline report.\n\nAlways clear supplements and herbs with the oncology team, because some interact with HER2-targeted therapy and chemotherapy.",
+      "sources": [
+        {
+          "title": "Effects of physical activity and obesity on survival of breast cancer patients: 10-year follow-up results of the randomized BREX (Breast Cancer and Exercise) study",
+          "publisher": "PubMed — Eur J Cancer",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198143/",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Exercise-based and multicomponent supportive care during breast cancer chemotherapy: a systematic review and exploratory network meta-analysis",
+          "publisher": "PubMed — Front Oncol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246752/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Effectiveness of a Mindful Self-Compassion Training with and without Spousal Participation on Psychological Distress and Sleep Quality in Women With Breast Cancer: A Three-Arm Randomized Controlled Trial",
+          "publisher": "PubMed — Adv Biomed Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246042/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Ageing-associated vulnerability to HER2-targeted therapy-induced cardiotoxicity: Mechanisms, biomarkers, and emerging therapeutic strategies",
+          "publisher": "PubMed — Ageing Res Rev",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223485/",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Prognostic Impact of 21-Gene Assay and Intrinsic Subtypes on Early and Late Recurrence in HER2-Positive Breast Cancer: N9831 Trial",
+          "publisher": "PubMed — Clin Cancer Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231501/",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "topic": "Sleep — Restless & Disjointed Sleep",
+      "icon": "moon",
+      "body": "For broken, restless nights, this week's research covers which exercise helps most, a low-dose option for staying asleep, and a nutrient worth checking if your legs won't settle.\n\n- **Which exercise helps sleep most?** A *Journal of Sleep Research* network meta-analysis of **84 RCTs (8,548 people with sleep disorders)** found that exercise improved **sleep efficiency** and most objectively measured sleep markers, though not total sleep time. **Combined aerobic exercise, walking/running and mind-body exercise** (yoga, Tai Chi) improved *objective* sleep the most, while **resistance training** improved *how well people felt they slept* the most. Hypoxic training and relaxation-only routines did little.\n- **Waking during the night (sleep maintenance).** A multicenter phase 3 RCT (141 adults with insomnia) tested **1.6 mg low-dose doxepin as a buccal film** each night for 4 weeks. On sleep studies, time awake after falling asleep dropped by **58 minutes** versus placebo, and total sleep rose by **74 minutes**. Adverse-event rates matched placebo, with no next-day grogginess. Doxepin is prescription-only; low-dose tablets (3–6 mg) are already approved in the US for sleep-maintenance insomnia, so this is a conversation to have with a doctor.\n- **Restless legs: check vitamin B12 as well as iron.** In a matched cohort of **~209,000 adults**, B12 deficiency (<200 pg/mL) was linked to a **35% higher rate of new RLS diagnoses** and 25% more periodic limb movement disorder over 2 years. Even *low-normal* B12 (200–299) carried a 25% higher risk. The absolute difference was small (0.84% vs 0.62%), and the authors say trials are needed to show that repletion helps.\n- **Drug-free relief for RLS.** In a randomized trial of 60 hemodialysis patients with RLS, **10 minutes of calf vibration therapy or instrument-assisted soft-tissue massage, three times a week for 4 weeks**, reduced RLS severity and pain and improved sleep quality versus usual care. The population is specific, but the low-risk technique (a massage gun or vibration device on the calves) may be worth trying.\n\nSimple stack to discuss: regular walking or yoga plus 2× strength training, ferritin **and** B12 labs if your legs are restless, calf vibration or massage in the evening, and CBT-I first for chronic insomnia.",
+      "sources": [
+        {
+          "title": "Effects of Different Exercise Intervention Modalities on Subjective and Objective Sleep Outcome Indicators in Individuals With Sleep Disorders: A Systematic Review and Network Meta-Analysis",
+          "publisher": "PubMed — J Sleep Res",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242337/",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Efficacy and safety of a novel buccal film formulation of low-dose doxepin in insomnia disorder: a multicenter randomized phase 3 trial",
+          "publisher": "PubMed — Sleep Med",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216452/",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Association of Vitamin B12 Deficiency With Newly Recorded Restless Legs Syndrome: A Multicenter Propensity Score-Matched Cohort Study",
+          "publisher": "PubMed — Clin Nutr ESPEN",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250811/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Comparison of the Effects of Vibration Therapy and Instrument-Assisted Soft Tissue Mobilization on Pain, Restless Legs Syndrome Severity, and Sleep Quality in Hemodialysis Patients: A Randomized Controlled Trial",
+          "publisher": "PubMed — Hemodial Int",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254387/",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
