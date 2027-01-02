@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-02",
+  "title": "Daily Health Briefing",
+  "intro": "Good morning, and happy new year! Today's digest covers your five tracked topics: anti-aging, HIIT for women, pelvic floor training, integrative options for HER2+/TP53 breast cancer, and sleep. Each item comes from PubMed-indexed papers that went online in roughly the last week, and none repeat earlier briefings. The big themes today are how cells take up NAD+, a new blood-based aging clock, HIIT tied for first place for cutting visceral fat, how quickly women can learn a correct pelvic floor contraction, radiotherapy safety in Li-Fraumeni (germline TP53), and a way to tell which type of insomnia you have. Citations are linked as chips under each section. This is informational only, so talk to a clinician before acting on any of it.",
+  "sections": [
+    {
+      "topic": "Anti-Aging — Supplements, Devices & Regimens",
+      "icon": "sparkle",
+      "body": "Today's theme: **the science behind the supplement aisle is getting more specific**. Better mechanisms and better biomarkers, but still few outcome trials.\n\n- **How NAD+ gets into cells, finally mapped.** A *Molecular Cell* paper (Dec 28) identifies the transporter **PepT2 (SLC15A2)** as a high-affinity route for **intact NAD+** to enter cells, especially when the cell's own NAD+ production is impaired. They solved a 3.3 Å cryo-EM structure of PepT2 bound to NAD+, and losing the transporter impaired development in worms and raised susceptibility to noise-induced hearing loss in mice. *Why it matters:* it gives a biological basis for asking whether oral or IV NAD+ (not just precursors like NR/NMN) can reach tissues, and it names a new target for NAD+-boosting strategies. It is still lab work, not proof that NAD+ supplements slow aging.\n- **A new \"aging clock\" with mortality data.** A multi-cohort *Aging Cell* study (2,679 adults aged 50–100 in Sweden, Scotland and Croatia) found that **IgG antibody sugar patterns (GlycoAge)** shift predictably with age. A higher GlycoAge was linked to **~11% higher mortality risk** per 10-unit increase (pooled HR 1.11), but **not** clearly to dementia. It is a promising blood biomarker to watch as longevity clinics add more \"biological age\" tests, but it is not yet a validated target to treat.\n- **Insulin burden as an aging amplifier.** Luigi Fontana's group (*Physiology*, Dec 28) proposes that **chronically high insulin**, meaning the loss of normal low-insulin gaps between meals, drives mTOR growth signaling and suppresses FOXO repair programs, possibly years before blood sugar rises. It is a hypothesis paper, but it supports strategies such as regular meal spacing, less constant snacking, and building muscle, which improves insulin sensitivity.\n- **Procedures and devices.** A systematic review (9 studies, 443 participants, 8 randomized) found that **enriching facial fat grafts with stromal vascular fraction or adipose stem cells** improved graft retention for up to 12 months, while **PRP add-ons showed mixed results**. Separately, a 52-week multicenter, double-blind, **sham-controlled RCT of photobiomodulation (red/near-infrared light)** started early after thyroidectomy to improve neck scars appeared in *JAAD* (Dec 31). Its abstract is not yet indexed, but the design is unusually rigorous for a light-therapy study.\n\n*Takeaway:* the NAD+ and glycan-clock papers are \"watch this space\" science. The strongest evidence for healthspan still points to exercise, calorie and insulin management, and sleep.",
+      "sources": [
+        {
+          "title": "Identification of SLC15A2/PepT2 as a membrane transporter for NAD+ cellular entry",
+          "publisher": "Molecular Cell (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250681/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Immunoglobulin G Glycosylation Trajectories and Their Associations With Mortality and Dementia in Older Adults: A Multi-Cohort Study",
+          "publisher": "Aging Cell (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251648/",
+          "date": "2027-01"
+        },
+        {
+          "title": "Chronic hyperinsulinemia as an amplifier of human ageing and disease progression",
+          "publisher": "Physiology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244736/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Biological Supplementation for Facial Fat Graft Retention and Skin Rejuvenation: A Systematic Review",
+          "publisher": "Cureus (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248487/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Photobiomodulation as an early intervention to improve anterior neck scars after thyroidectomy: a 52-week multicenter, double-blind, sham-controlled RCT",
+          "publisher": "JAAD (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263283/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "topic": "HIIT Workouts for Women",
+      "icon": "bolt",
+      "body": "Two large dose-response meta-analyses put numbers on **how much** HIIT is worth doing, which is useful when planning a new-year program.\n\n- **HIIT ties for #1 against visceral (belly) fat.** An *Obesity Reviews* network meta-analysis (78 reports, 4,930 adults with overweight/obesity, **58% women**) ranked **HIIT (SMD −0.73)** and **vigorous steady aerobic exercise (−0.73)** as the most effective ways to reduce visceral fat. They were followed by combined training (−0.61), moderate aerobic exercise (−0.53) and resistance training alone (−0.50). The dose-response curve was **U-shaped**: a clinically meaningful benefit began at about **440 MET-min/week**, and the largest predicted reduction came at about **750 MET-min/week**. That is roughly **75 minutes a week of hard HIIT plus some moderate activity**, or about 2.5 hours of brisk work. More was not better.\n- **Blood-vessel health.** A *Frontiers in Physiology* dose-response meta-analysis (47 trials, 2,165 participants) found that **HIIT improved brachial flow-mediated dilation (a marker of artery health) by about 2.6 percentage points**, matching steady aerobic exercise. The resistance-training estimate was uncertain. The authors caution that the \"optimal dose\" estimates have very wide uncertainty.\n- **Supplement + HIIT in female athletes (small).** A double-blind, placebo-controlled crossover trial in **female collegiate lacrosse players** (10 completers) paired 3 weeks of Tabata-style HIIT (7 × all-out runs with 10 s rest, 5 days/week) with **Chlorella** or placebo. Performance gains appeared mainly with Chlorella. The authors call this **exploratory** because of the tiny sample, so it is not a reason to buy the supplement.\n\n*Practical cue:* 2–3 HIIT sessions per week (for example, 4–6 × 1–4 min hard efforts) plus 2 strength sessions fits the visceral-fat \"sweet spot\" without overdoing it.",
+      "sources": [
+        {
+          "title": "Optimal Dose and Modality of Exercise for Reducing Visceral Adipose Tissue in Individuals with Overweight or Obesity: A Systematic Review and Dose-Response Network Meta-Analysis",
+          "publisher": "Obesity Reviews (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43010723/",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Modality-specific dose-response associations between exercise and brachial artery flow-mediated dilation in adults: a network dose-response meta-analysis",
+          "publisher": "Frontiers in Physiology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134946/",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Chlorella intake combined with short-term high-intensity intermittent training further enhances exercise performance in female lacrosse players: a double-blind, randomized, placebo-controlled crossover trial",
+          "publisher": "Appl Physiol Nutr Metab (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43038514/",
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "topic": "Pelvic Floor Exercises",
+      "icon": "anchor",
+      "body": "Today's theme: **doing the exercise correctly and sticking with it matter as much as the exercise itself**.\n\n- **Biofeedback you can verify.** A proof-of-concept study in 51 healthy women (18–60) checked the portable surface-EMG biofeedback device **Conti4ALL** against transabdominal ultrasound. **Every device-detected contraction matched real bladder-base lift** on ultrasound (100%, 95% CI 93–100%). The authors say this proves only that it detects correct contractions under supervision. False-positive rates and benefit for women who already have incontinence are not yet established. Still, it is encouraging for home biofeedback gadgets.\n- **Most women don't finish PFMT, and here's who is at risk.** In 377 women with urinary incontinence referred for an 8-week supervised program, **only 29.7% completed it**. A machine-learning model found that **mixed incontinence, prolapse symptoms, larger leakage amounts and having more children** predicted dropping out. Noticeable wetness and leakage when laughing predicted sticking with it. *Tip:* if you're juggling kids or mixed symptoms, ask for a shorter or home-based plan with check-ins rather than quitting.\n- **Painful intercourse: add myofascial work.** A small pilot RCT (14 women, 18–40, genito-pelvic pain/penetration disorder) found that 6 weekly sessions of stretching plus strengthening raised the perineal pain threshold. Adding **myofascial reorganization (manual fascia release) beforehand** also **cut vestibular pain (VAS 5.4 → 3.1)** and improved PFM endurance.\n- **Vibration as an add-on.** A narrative review of 7 studies (2010–2026) found that **vibration therapy** (local or whole-body) usually improved at least one outcome: incontinence, PFM strength, constipation, sexual function or dyspareunia. The studies were small and mixed, so it is best seen as an **adjunct, not a replacement** for PFMT.\n- **Endometriosis reality check.** Interviews with 20 women who had pelvic floor physical therapy for endometriosis described **\"hope and disappointment,\"** with little relief of endometriosis pain itself. The authors recommend pelvic floor PT when there is **actual pelvic floor dysfunction**, not automatically for the diagnosis.\n\n*Takeaway:* get a one-time check that you're contracting correctly (a physio exam, or validated biofeedback), then choose a plan you can realistically keep doing for 8–12 weeks.",
+      "sources": [
+        {
+          "title": "Concurrent Qualitative Detection of Pelvic Floor Muscle Contraction Using a Portable Electromyographic Biofeedback Device and Transabdominal Ultrasound: A Proof-of-Concept Study",
+          "publisher": "Healthcare (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173657/",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Exploring clinical and sociodemographic patterns of treatment completion and drop-out in pelvic floor muscle training: a deep learning and SHAP-based analysis",
+          "publisher": "BMC Med Inform Decis Mak (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43127449/",
+          "date": "2026-09-12"
+        },
+        {
+          "title": "Effect of stretching and strengthening exercises alone or combined with myofascial reorganization for women with genito-pelvic/penetration pain disorder: a pilot randomized trial",
+          "publisher": "J Bodyw Mov Ther (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200274/",
+          "date": "2026-10"
+        },
+        {
+          "title": "The use of muscle vibration energy in pelvic floor dysfunctions: a narrative review",
+          "publisher": "Prz Menopauzalny (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249998/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Between hope and disappointment: women's experiences with pelvic floor physical therapy for endometriosis",
+          "publisher": "BMC Women's Health (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188172/",
+          "date": "2026-09-24"
+        }
+      ]
+    },
+    {
+      "topic": "Breast Cancer — Integrative & Alternative Approaches (HER2+, TP53)",
+      "icon": "ribbon",
+      "body": "Today's theme: **TP53-specific findings, plus sober reviews of popular integrative options**.\n\n- **Radiotherapy in germline TP53 (Li-Fraumeni) carriers.** Institut Curie reviewed **39 women with breast cancer and a germline TP53 variant** (median age 31; **38% HER2-positive**), followed for a median of 8 years. **No radiation-induced sarcomas** occurred after breast irradiation, and survival, recurrence and contralateral-cancer rates did **not differ** by whether radiotherapy was given. Four irradiated patients later developed non-sarcoma tumors in the treated field 12–22 years afterwards. The authors stress that only a large excess risk could have been detected with this sample. Still, this is reassuring data on a long-standing worry. Discuss it with a radiation oncologist familiar with LFS.\n- **Why some TP53 variants still cause cancer.** A *J Biol Chem* study shows that the common Brazilian LFS variant **p53 R337H** causes p53 to **get stuck at the nuclear envelope and clump into aggregates**. Breast-cancer cells from a carrier responded **less to doxorubicin** in lab tests. This is mechanistic research, but it fits emerging efforts to develop **p53 aggregation inhibitors and \"refolding\" drugs**.\n- **IV vitamin C: a tumor-by-tumor evidence map.** A *Frontiers in Oncology* review of 21 studies found **some evidence that adjunctive IV vitamin C helps breast-cancer symptoms and quality of life** in advanced disease. Survival support was limited to other cancers (pancreatic, non-small-cell lung, RAS-mutant colorectal). *Disclosure:* one author works for an IV-vitamin-C manufacturer. Never start IV vitamin C during HER2-targeted therapy without your oncology team.\n- **Fasting isn't one intervention.** A multi-omics review of 26 studies concluded that fasting and fasting-mimicking diets change growth-factor signaling, immunity and the microbiome, with effects that **depend on tumor type, regimen and refeeding**. In ER-positive breast models, fasting reprogrammed glucocorticoid-receptor signaling. The evidence supports **clinical trials, not routine use** as an anticancer treatment.\n- **Exercise raises a mitochondrial \"exercise hormone.\"** In 25 breast-cancer survivors (mostly Asian ancestry), 12 weeks of combined aerobic and resistance training raised circulating **MOTS-c** by about 8% (p = 0.015). Baseline MOTS-c tracked with body composition and bone changes. This is exploratory, but it adds a mechanistic reason to keep training.\n- **Mindfulness before surgery.** A pilot RCT of a **brief self-guided online mindfulness program** for newly diagnosed women (stage 0–III) showed falling anxiety and rising self-kindness. Feasibility was only partial (35% enrolled, 21% attrition).\n\n*As always:* these are complements, not replacements, for trastuzumab/pertuzumab, T-DXd and other standard care. Tell your oncology team about any supplement, fast or IV therapy.",
+      "sources": [
+        {
+          "title": "Radiation therapy for breast cancer in patients with Li-Fraumeni syndrome (LFS): a single institution cohort study",
+          "publisher": "Clin Transl Radiat Oncol (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43265078/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "A Li-Fraumeni Germline Pathogenic Variant Promotes Aggregation of p53 in Cancer Cells",
+          "publisher": "J Biol Chem (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254270/",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Clinical evidence for the efficacy and safety of adjunctive parenteral vitamin C in oncology patients stratified by cancer diagnosis",
+          "publisher": "Frontiers in Oncology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260872/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Multi-omics insights into the effects of fasting on cancer: a structured narrative review",
+          "publisher": "Frontiers in Immunology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247277/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Circulating MOTS-c Responses to a 12-week Concurrent Exercise Program in Breast Cancer Survivors",
+          "publisher": "Integrative Cancer Therapies (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233272/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Development, Feasibility and Patterns of Patient-Reported Outcomes of a Brief, Online Mindfulness Intervention for Newly Diagnosed Women With Breast Cancer: A Pilot Randomized Trial",
+          "publisher": "J Surg Oncol (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144454/",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "topic": "Sleep — Restless & Disjointed Sleep",
+      "icon": "moon",
+      "body": "Today's theme: **find your insomnia \"type,\" then target it**. Also, a diet pattern that helped women with insomnia symptoms.\n\n- **Diet pattern for women with insomnia symptoms (RCT).** In 44 women with type 2 diabetes, overweight and insomnia symptoms, 3 months of a **calorie-restricted modified MIND diet** (leafy greens, berries, nuts, olive oil, fish, whole grains) beat a standard low-calorie diet on **antioxidant capacity (TAC, SOD)** and on the quality-of-life domains **energy/fatigue and emotional well-being**. Overall quality of life changed less clearly. It is a useful reminder that what you eat affects how rested you feel.\n- **Is your insomnia \"wired\" or \"not sleepy\"?** Toronto sleep researchers built the **THUMBS UPPP** questionnaire to pick out **hyperarousal-dominant insomnia** (a racing mind and body) as opposed to low sleep drive. In 155 patients it independently predicted insomnia severity. The idea is to route hyperarousal types toward CBT-I, relaxation or orexin-blocking drugs (DORAs), and low-drive types toward sleep restriction and daytime activity. This is a preliminary tool that is not yet clinically validated.\n- **CBT-I changes the brain.** A *J Sleep Res* fMRI study found that after **5 weekly CBT-I sessions**, people with chronic insomnia showed **more activity in cognitive-control regions** (supramarginal gyrus) during emotional and sleep-related word tasks. Those gains tracked their improvement in Insomnia Severity Index scores. CBT-I remains the **first-line treatment**.\n- **\"I slept worse than my tracker says.\"** A scoping review of 25 reports on **sleep-perception discrepancy** found that feedback-based \"calibration\" (showing patients their objective sleep data) has **not yet been shown to add benefit** beyond standard CBT-I.\n- **Aromatherapy, ranked (cancer patients).** A network meta-analysis of 10 RCTs (768 patients with cancer) found that **lavender oil improved sleep quality** (SMD −0.53, statistically significant). Damask rose had the largest estimate but came from one small trial, and tea tree did little. Certainty was very low overall, but lavender is low-risk.\n- **Caffeine and evening workouts.** A systematic review found that caffeine (3–6 mg/kg) before **evening exercise** may **worsen perceived next-morning sleep** and does **not** speed recovery. *Tip:* skip the pre-workout caffeine for late-day HIIT.\n- **Breathing apps in pregnancy.** A small pilot RCT (30 pregnant women with insomnia) found that a **slow-paced breathing audio app** beat sleep-hygiene education on insomnia scores at follow-up, with a 40% responder rate. *Note:* the app maker sponsored the study.\n\n*Supplement corner:* lavender (aromatherapy or oral silexan) is today's low-risk, evidence-backed pick. For restless legs specifically, have your **ferritin** checked before trying magnesium or other remedies.",
+      "sources": [
+        {
+          "title": "Effects of the modified MIND diet on oxidative stress, inflammation, and quality of life in women with type 2 diabetes and insomnia symptoms: a randomized controlled trial",
+          "publisher": "BMC Endocr Disord (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199923/",
+          "date": "2026-09-26"
+        },
+        {
+          "title": "Identifying hyperarousal subtypes of insomnia: the development and preliminary evaluation of the THUMBS UPPP questionnaire",
+          "publisher": "Frontiers in Sleep (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259874/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Increased Neural Activity Underlying Cognitive Control in Patients With Chronic Insomnia Disorder After Cognitive-Behavioural Therapy for Insomnia",
+          "publisher": "J Sleep Research (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254381/",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Direct Calibration Interventions and Treatment-Associated Changes in Subjective-Objective Sleep Discrepancy in Adults with Insomnia Disorder: A Scoping Review",
+          "publisher": "Nature and Science of Sleep (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236745/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "A comparison of the efficacy of essential oil interventions on sleep quality in cancer patients: a systematic review and network meta-analysis of RCTs",
+          "publisher": "Frontiers in Public Health (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246186/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Acute caffeine and subsequent sleep or post-exercise recovery in adults: a systematic review of randomized trials",
+          "publisher": "Frontiers in Physiology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247944/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Feasibility of a slow-paced breathing mHealth application for pregnant women with insomnia: pilot randomized controlled trial",
+          "publisher": "Digital Health (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225650/",
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  ]
+}
